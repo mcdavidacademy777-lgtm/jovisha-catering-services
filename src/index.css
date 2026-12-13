@@ -1,0 +1,220 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF5EE;
+  --color-ivory-soft: #FFFDF9;
+  --color-cream-blush: #F3E2D8;
+  --color-logo-blush: #EED0C2;
+  --color-cocoa: #2C1810;
+  --color-cocoa-mid: #4A2B1F;
+  --color-cocoa-soft: #725042;
+  --color-gold: #C89B54;
+  --color-gold-light: #E6C587;
+  --color-gold-deep: #966B2B;
+  --color-berry: #A83B57;
+  --color-berry-light: #C65370;
+  --color-berry-soft: #F7E0E6;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-cocoa);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  section[id],
+  div[id="wedding-collection"] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #A83B57;
+    outline-offset: 2px;
+  }
+}
+
+/* Layered luxury shadows & 3D perspective depth */
+.shadow-patisserie {
+  box-shadow:
+    0 2px 6px rgba(44, 24, 16, 0.04),
+    0 12px 28px -8px rgba(44, 24, 16, 0.12),
+    0 28px 54px -20px rgba(44, 24, 16, 0.16);
+}
+
+.shadow-patisserie-hover {
+  box-shadow:
+    0 4px 12px rgba(44, 24, 16, 0.06),
+    0 20px 40px -10px rgba(44, 24, 16, 0.18),
+    0 38px 70px -18px rgba(168, 59, 87, 0.14);
+}
+
+.shadow-gold-glow {
+  box-shadow:
+    0 10px 30px -8px rgba(200, 155, 84, 0.36),
+    0 2px 8px rgba(44, 24, 16, 0.08);
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.perspective-stage {
+  perspective: 1400px;
+}
+
+.translate-z-16 {
+  transform: translateZ(16px);
+}
+
+.translate-z-28 {
+  transform: translateZ(28px);
+}
+
+.translate-z-40 {
+  transform: translateZ(40px);
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(-1deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 14px) rotate(1deg);
+  }
+}
+
+@keyframes floatReverse {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotate(1.5deg);
+  }
+  50% {
+    transform: translate3d(0, 10px, 18px) rotate(-1deg);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 7s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatReverse 8.5s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.gold-shimmer-line::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 253, 249, 0.45),
+    transparent
+  );
+  transform: translateX(-120%) skewX(-18deg);
+  animation: shimmerSweep 4.5s ease-in-out infinite;
+}
+
+/* Warm subtle patisserie backdrop mesh */
+.bakery-mesh-bg {
+  background-color: #FAF5EE;
+  background-image:
+    radial-gradient(at 8% 12%, rgba(238, 208, 194, 0.48) 0px, transparent 48%),
+    radial-gradient(at 92% 18%, rgba(200, 155, 84, 0.16) 0px, transparent 42%),
+    radial-gradient(at 80% 88%, rgba(168, 59, 87, 0.10) 0px, transparent 45%),
+    radial-gradient(at 14% 84%, rgba(230, 197, 135, 0.18) 0px, transparent 40%);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3E8DC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C89B54;
+  border-radius: 9999px;
+  border: 2px solid #F3E8DC;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #966B2B;
+}
+
+/* Touch / coarse devices: keep transforms flat for zero scroll jank */
+@media (hover: none), (pointer: coarse) {
+  .preserve-3d {
+    transform-style: flat;
+  }
+  .translate-z-16,
+  .translate-z-28,
+  .translate-z-40 {
+    transform: none;
+  }
+}
+
+/* Full reduced-motion accessibility compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-float-slow,
+  .animate-float-reverse,
+  .animate-fade-up,
+  .gold-shimmer-line::after {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
