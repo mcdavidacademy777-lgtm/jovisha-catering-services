@@ -71,7 +71,7 @@ export function OrderingGuideSection() {
   return (
     <section
       id="ordering-guide"
-      className="relative border-t border-[#C89B54]/20 bg-[#FAF5EE] py-16 sm:py-22"
+      className="relative border-t border-[#C6E2F7] bg-[#DCEEFB] py-16 sm:py-22"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -103,7 +103,7 @@ export function OrderingGuideSection() {
             </a>
             <a
               href="tel:+233246521157"
-              className="inline-flex items-center gap-2 rounded-full border border-[#C89B54]/45 bg-[#FFFDF9] px-4 py-2.5 text-xs font-semibold text-[#2C1810] transition-colors hover:border-[#A83B57] hover:text-[#A83B57]"
+              className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF] px-4 py-2.5 text-xs font-semibold text-[#2C1810] transition-colors hover:border-[#A83B57] hover:text-[#A83B57]"
             >
               <Phone className="h-3.5 w-3.5 text-[#C89B54]" />
               <span>Call 024 652 1157</span>
@@ -118,7 +118,7 @@ export function OrderingGuideSection() {
               key={card.title}
               maxTilt={5}
               scale={1.012}
-              className="h-full rounded-[1.75rem] border border-[#C89B54]/30 bg-[#FFFDF9] p-6 shadow-patisserie"
+              className="h-full rounded-[1.75rem] border border-[#C6E2F7] bg-[#FFFFFF] p-6 shadow-patisserie"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F7E0E6]/75 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#A83B57]">
@@ -142,10 +142,10 @@ export function OrderingGuideSection() {
         {/* Row 2: Adenta Pickup & Accra Delivery Zones + Mobile Money Confirmation */}
         <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-12">
           {/* Adenta Pickup & Accra Delivery Zones Table */}
-          <div className="rounded-[2rem] border border-[#C89B54]/32 bg-[#FFFDF9] p-6 shadow-patisserie lg:col-span-7">
-            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#C89B54]/20 pb-4">
+          <div className="rounded-[2rem] border border-[#C6E2F7] bg-[#FFFFFF] p-6 shadow-patisserie lg:col-span-7">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#C6E2F7] pb-4">
               <div className="flex items-center gap-3">
-                <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#F3E2D8] text-[#A83B57]">
+                <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#DCEEFB] text-[#A83B57]">
                   <Truck className="h-5 w-5" />
                 </span>
                 <div>
@@ -164,7 +164,7 @@ export function OrderingGuideSection() {
               </span>
             </div>
 
-            <div className="mt-4 divide-y divide-[#C89B54]/18">
+            <div className="mt-4 divide-y divide-[#C6E2F7]/75">
               {DELIVERY_ZONES.map((zone) => (
                 <div
                   key={zone.id}
@@ -180,7 +180,7 @@ export function OrderingGuideSection() {
                     className={`self-start rounded-full px-3 py-1 text-xs font-bold sm:self-auto ${
                       zone.feeGhs === 0
                         ? 'bg-[#EBF7F0] text-[#1E5636]'
-                        : 'bg-[#FAF5EE] text-[#966B2B] ring-1 ring-[#C89B54]/30'
+                        : 'bg-[#DCEEFB]/75 text-[#966B2B] ring-1 ring-[#C6E2F7]'
                     }`}
                   >
                     {zone.feeGhs === 0
@@ -193,17 +193,17 @@ export function OrderingGuideSection() {
           </div>
 
           {/* Mobile Money & WhatsApp Deposit Confirmation */}
-          <div className="flex flex-col justify-between rounded-[2rem] border border-[#C89B54]/40 bg-gradient-to-br from-[#2C1810] via-[#3B2117] to-[#23120C] p-6 text-[#FAF5EE] shadow-patisserie lg:col-span-5">
+          <div className="flex flex-col justify-between rounded-[2rem] border border-[#C89B54]/40 bg-gradient-to-br from-[#2C1810] via-[#3B2117] to-[#23120C] p-6 text-[#FFFFFF] shadow-patisserie lg:col-span-5">
             <div>
               <div className="flex items-center gap-3">
                 <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#E6C587]/18 text-[#E6C587]">
                   <Smartphone className="h-5 w-5" />
                 </span>
                 <div>
-                  <h3 className="font-display text-2xl font-bold text-[#FAF5EE]">
+                  <h3 className="font-display text-2xl font-bold text-[#FFFFFF]">
                     Mobile Money &amp; WhatsApp Confirmation
                   </h3>
-                  <p className="text-xs text-[#EED0C2]/80">
+                  <p className="text-xs text-[#DCEEFB]/80">
                     Fast, personal verification — no online card risk
                   </p>
                 </div>
@@ -216,10 +216,10 @@ export function OrderingGuideSection() {
                       {item.step}
                     </span>
                     <div>
-                      <p className="text-sm font-bold text-[#FAF5EE]">
+                      <p className="text-sm font-bold text-[#FFFFFF]">
                         {item.title}
                       </p>
-                      <p className="mt-0.5 text-xs leading-relaxed text-[#EED0C2]/80">
+                      <p className="mt-0.5 text-xs leading-relaxed text-[#DCEEFB]/85">
                         {item.detail}
                       </p>
                     </div>
@@ -227,7 +227,7 @@ export function OrderingGuideSection() {
                 ))}
               </ol>
 
-              <div className="mt-5 rounded-2xl border border-[#E6C587]/22 bg-[#1D0F0A]/65 p-3.5 text-xs text-[#EED0C2]/85">
+              <div className="mt-5 rounded-2xl border border-[#E6C587]/22 bg-[#1D0F0A]/65 p-3.5 text-xs text-[#DCEEFB]/88">
                 <p className="flex items-center gap-1.5 font-semibold text-[#E6C587]">
                   <UtensilsCrossed className="h-3.5 w-3.5" />
                   Large Event &amp; Wedding Bookings

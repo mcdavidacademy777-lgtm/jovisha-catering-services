@@ -143,7 +143,7 @@ export function CustomCateringStudio() {
   return (
     <section
       id="custom-studio"
-      className="relative border-t border-[#C89B54]/20 py-20"
+      className="relative border-t border-[#C6E2F7] py-20"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -168,7 +168,7 @@ export function CustomCateringStudio() {
           <button
             type="button"
             onClick={resetActiveCustomDraft}
-            className="inline-flex cursor-pointer items-center gap-1.5 self-start rounded-full border border-[#C89B54]/40 bg-[#FFFDF9] px-4 py-2 text-xs font-semibold text-[#5C3D30] transition-colors hover:border-[#A83B57] hover:text-[#A83B57] md:self-auto"
+            className="inline-flex cursor-pointer items-center gap-1.5 self-start rounded-full border border-[#C6E2F7] bg-[#FFFFFF] px-4 py-2 text-xs font-semibold text-[#5C3D30] transition-colors hover:border-[#A83B57] hover:text-[#A83B57] md:self-auto"
           >
             <RotateCcw className="h-3.5 w-3.5" />
             Reset Configurator
@@ -179,12 +179,12 @@ export function CustomCateringStudio() {
           {/* LEFT: Multi-Step Interactive Configurator */}
           <div className="space-y-6 lg:col-span-7">
             {/* 1. Event Occasion */}
-            <div className="rounded-[2rem] border border-[#C89B54]/30 bg-[#FFFDF9] p-5 shadow-patisserie sm:p-6">
+            <div className="rounded-[2rem] border border-[#C6E2F7] bg-[#FFFFFF] p-5 shadow-patisserie sm:p-6">
               <div className="flex items-center justify-between">
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#966B2B]">
                   1 · Choose Event Occasion
                 </p>
-                <span className="rounded-full bg-[#FAF5EE] px-2.5 py-0.5 text-[11px] font-semibold text-[#A83B57]">
+                <span className="rounded-full bg-[#DCEEFB] px-2.5 py-0.5 text-[11px] font-semibold text-[#A83B57]">
                   {activeCustomDraft.eventType}
                 </span>
               </div>
@@ -201,8 +201,8 @@ export function CustomCateringStudio() {
                       }
                       className={`cursor-pointer rounded-2xl border p-3.5 text-left transition-all ${
                         selected
-                          ? 'border-[#A83B57] bg-[#2C1810] text-[#FAF5EE] shadow-md'
-                          : 'border-[#C89B54]/30 bg-[#FAF5EE]/70 text-[#2C1810] hover:border-[#A83B57]/60 hover:bg-[#FFFDF9]'
+                          ? 'border-[#A83B57] bg-[#2C1810] text-[#FFFFFF] shadow-md'
+                          : 'border-[#C6E2F7] bg-[#DCEEFB]/70 text-[#2C1810] hover:border-[#A83B57]/60 hover:bg-[#FFFFFF]'
                       }`}
                     >
                       <p className="text-sm font-bold leading-snug">
@@ -210,7 +210,7 @@ export function CustomCateringStudio() {
                       </p>
                       <p
                         className={`mt-1 text-[11px] leading-snug ${
-                          selected ? 'text-[#EED0C2]/80' : 'text-[#6B4A3D]'
+                          selected ? 'text-[#DCEEFB]/80' : 'text-[#6B4A3D]'
                         }`}
                       >
                         {occasion.tagline}
@@ -222,7 +222,7 @@ export function CustomCateringStudio() {
             </div>
 
             {/* 2. Cake Tiers & Pastry/Dessert Catering Trays */}
-            <div className="rounded-[2rem] border border-[#C89B54]/30 bg-[#FFFDF9] p-5 shadow-patisserie sm:p-6">
+            <div className="rounded-[2rem] border border-[#C6E2F7] bg-[#FFFFFF] p-5 shadow-patisserie sm:p-6">
               <div className="flex items-center justify-between">
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#966B2B]">
                   2 · Cake Tier Structure &amp; Catering Trays
@@ -246,7 +246,7 @@ export function CustomCateringStudio() {
                       className={`flex cursor-pointer items-start justify-between gap-2 rounded-2xl border p-3.5 text-left transition-all ${
                         selected
                           ? 'border-[#A83B57] bg-[#F7E0E6]/45 ring-1 ring-[#A83B57]/35'
-                          : 'border-[#C89B54]/28 bg-[#FAF5EE]/65 hover:border-[#C89B54]'
+                          : 'border-[#C6E2F7] bg-[#DCEEFB]/65 hover:border-[#C89B54]'
                       }`}
                     >
                       <div>
@@ -257,7 +257,7 @@ export function CustomCateringStudio() {
                           {tier.dimensions} · {tier.servesLabel}
                         </p>
                       </div>
-                      <span className="shrink-0 rounded-full bg-[#FFFDF9] px-2.5 py-1 text-xs font-bold text-[#966B2B] ring-1 ring-[#C89B54]/30">
+                      <span className="shrink-0 rounded-full bg-[#FFFFFF] px-2.5 py-1 text-xs font-bold text-[#966B2B] ring-1 ring-[#C6E2F7]">
                         {tier.priceGhs === 0
                           ? 'GH₵ 0'
                           : formatGhsCompact(tier.priceGhs)}
@@ -268,7 +268,7 @@ export function CustomCateringStudio() {
               </div>
 
               {/* Catering Trays Steppers */}
-              <div className="mt-5 border-t border-[#C89B54]/20 pt-4">
+              <div className="mt-5 border-t border-[#C6E2F7] pt-4">
                 <p className="text-xs font-semibold uppercase tracking-wider text-[#4A2B1F]">
                   Add Pastry, Loaf &amp; Parfait Catering Trays
                 </p>
@@ -282,8 +282,8 @@ export function CustomCateringStudio() {
                         key={tray.id}
                         className={`flex items-center gap-3 rounded-2xl border p-3 transition-all ${
                           qty > 0
-                            ? 'border-[#A83B57]/60 bg-[#FFFDF9] shadow-xs'
-                            : 'border-[#C89B54]/25 bg-[#FAF5EE]/55'
+                            ? 'border-[#A83B57]/60 bg-[#FFFFFF] shadow-xs'
+                            : 'border-[#C6E2F7] bg-[#DCEEFB]/55'
                         }`}
                       >
                         <img
@@ -301,7 +301,7 @@ export function CustomCateringStudio() {
                               {formatGhsCompact(tray.priceGhs)}
                             </strong>
                           </p>
-                          <div className="mt-1.5 inline-flex items-center rounded-full border border-[#C89B54]/35 bg-[#FAF5EE] p-0.5">
+                          <div className="mt-1.5 inline-flex items-center rounded-full border border-[#C6E2F7] bg-[#DCEEFB] p-0.5">
                             <button
                               type="button"
                               onClick={() => adjustTrayCount(tray.id, -1)}
@@ -331,7 +331,7 @@ export function CustomCateringStudio() {
             </div>
 
             {/* 3. Flavors, Finish & Theme Colors */}
-            <div className="rounded-[2rem] border border-[#C89B54]/30 bg-[#FFFDF9] p-5 shadow-patisserie sm:p-6">
+            <div className="rounded-[2rem] border border-[#C6E2F7] bg-[#FFFFFF] p-5 shadow-patisserie sm:p-6">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#966B2B]">
                 3 · Flavor Profiles, Finish &amp; Theme Colors
               </p>
@@ -352,8 +352,8 @@ export function CustomCateringStudio() {
                         onClick={() => toggleFlavor(flavor)}
                         className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs font-semibold transition-all ${
                           active
-                            ? 'bg-[#2C1810] text-[#FAF5EE] shadow-xs'
-                            : 'border border-[#C89B54]/30 bg-[#FAF5EE]/70 text-[#5C3D30] hover:border-[#A83B57]'
+                            ? 'bg-[#2C1810] text-[#FFFFFF] shadow-xs'
+                            : 'border border-[#C6E2F7] bg-[#DCEEFB]/70 text-[#5C3D30] hover:border-[#A83B57]'
                         }`}
                       >
                         {active && <Check className="h-3 w-3 text-[#E6C587]" />}
@@ -386,7 +386,7 @@ export function CustomCateringStudio() {
                           className={`cursor-pointer rounded-2xl border p-3 text-left transition-all ${
                             selected
                               ? 'border-[#A83B57] bg-[#F7E0E6]/45'
-                              : 'border-[#C89B54]/28 bg-[#FAF5EE]/60 hover:border-[#C89B54]'
+                              : 'border-[#C6E2F7] bg-[#DCEEFB]/60 hover:border-[#C89B54]'
                           }`}
                         >
                           <div className="flex items-center justify-between gap-2">
@@ -428,8 +428,8 @@ export function CustomCateringStudio() {
                         }
                         className={`flex cursor-pointer items-center gap-2.5 rounded-xl border px-3 py-2 text-left text-xs font-medium transition-all ${
                           selected
-                            ? 'border-[#A83B57] bg-[#FFFDF9] font-semibold text-[#2C1810] ring-1 ring-[#A83B57]/30'
-                            : 'border-[#C89B54]/25 bg-[#FAF5EE]/55 text-[#5C3D30] hover:border-[#C89B54]'
+                            ? 'border-[#A83B57] bg-[#FFFFFF] font-semibold text-[#2C1810] ring-1 ring-[#A83B57]/30'
+                            : 'border-[#C6E2F7] bg-[#DCEEFB]/55 text-[#5C3D30] hover:border-[#C89B54]'
                         }`}
                       >
                         <span className="flex shrink-0 -space-x-1">
@@ -453,13 +453,13 @@ export function CustomCateringStudio() {
                     updateActiveCustomDraft({ colorTheme: e.target.value })
                   }
                   placeholder="Or type custom theme colors (e.g. Burgundy, Rose Gold & Cream)"
-                  className="mt-2.5 w-full rounded-xl border border-[#C89B54]/30 bg-[#FAF5EE]/65 px-3.5 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                  className="mt-2.5 w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/65 px-3.5 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                 />
               </div>
             </div>
 
             {/* 4. Topper / Inscription, Guest Count, Date & Pickup/Delivery */}
-            <div className="rounded-[2rem] border border-[#C89B54]/30 bg-[#FFFDF9] p-5 shadow-patisserie sm:p-6">
+            <div className="rounded-[2rem] border border-[#C6E2F7] bg-[#FFFFFF] p-5 shadow-patisserie sm:p-6">
               <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#966B2B]">
                 4 · Topper Text, Date, Guests &amp; Adenta / Accra Fulfillment
               </p>
@@ -482,7 +482,7 @@ export function CustomCateringStudio() {
                       })
                     }
                     placeholder={activeOccasion.detailPlaceholder}
-                    className="mt-1.5 w-full rounded-xl border border-[#C89B54]/35 bg-[#FAF5EE]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                 </div>
 
@@ -503,7 +503,7 @@ export function CustomCateringStudio() {
                       })
                     }
                     placeholder={activeOccasion.inscriptionPlaceholder}
-                    className="mt-1.5 w-full rounded-xl border border-[#C89B54]/35 bg-[#FAF5EE]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                 </div>
 
@@ -521,7 +521,7 @@ export function CustomCateringStudio() {
                     onChange={(e) =>
                       updateActiveCustomDraft({ eventDate: e.target.value })
                     }
-                    className="mt-1.5 w-full rounded-xl border border-[#C89B54]/35 bg-[#FAF5EE]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                 </div>
 
@@ -568,7 +568,7 @@ export function CustomCateringStudio() {
                       className={`inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border py-2.5 text-xs font-semibold transition-all ${
                         activeCustomDraft.fulfillment === 'pickup'
                           ? 'border-[#A83B57] bg-[#F7E0E6]/60 text-[#A83B57]'
-                          : 'border-[#C89B54]/30 bg-[#FAF5EE]/60 text-[#5C3D30]'
+                          : 'border-[#C6E2F7] bg-[#DCEEFB]/60 text-[#5C3D30]'
                       }`}
                     >
                       <Store className="h-4 w-4" />
@@ -588,7 +588,7 @@ export function CustomCateringStudio() {
                       className={`inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border py-2.5 text-xs font-semibold transition-all ${
                         activeCustomDraft.fulfillment === 'delivery'
                           ? 'border-[#A83B57] bg-[#F7E0E6]/60 text-[#A83B57]'
-                          : 'border-[#C89B54]/30 bg-[#FAF5EE]/60 text-[#5C3D30]'
+                          : 'border-[#C6E2F7] bg-[#DCEEFB]/60 text-[#5C3D30]'
                       }`}
                     >
                       <Truck className="h-4 w-4" />
@@ -606,7 +606,7 @@ export function CustomCateringStudio() {
                           })
                         }
                         aria-label="Select Accra delivery zone"
-                        className="rounded-xl border border-[#C89B54]/35 bg-[#FAF5EE]/65 px-3.5 py-2.5 text-xs font-medium text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                        className="rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/65 px-3.5 py-2.5 text-xs font-medium text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                       >
                         {DELIVERY_ZONES.filter(
                           (z) => z.id !== 'pickup-adenta'
@@ -626,7 +626,7 @@ export function CustomCateringStudio() {
                           })
                         }
                         placeholder="Venue / Street / GhanaPost GPS"
-                        className="rounded-xl border border-[#C89B54]/35 bg-[#FAF5EE]/65 px-3.5 py-2.5 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                        className="rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/65 px-3.5 py-2.5 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                       />
                     </div>
                   )}
@@ -648,7 +648,7 @@ export function CustomCateringStudio() {
                       updateActiveCustomDraft({ customerName: e.target.value })
                     }
                     placeholder="e.g. Akosua Mensah"
-                    className="mt-1.5 w-full rounded-xl border border-[#C89B54]/35 bg-[#FAF5EE]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                 </div>
 
@@ -667,7 +667,7 @@ export function CustomCateringStudio() {
                       updateActiveCustomDraft({ phone: e.target.value })
                     }
                     placeholder="e.g. 024 000 0000"
-                    className="mt-1.5 w-full rounded-xl border border-[#C89B54]/35 bg-[#FAF5EE]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/65 px-3.5 py-2.5 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                 </div>
 
@@ -686,7 +686,7 @@ export function CustomCateringStudio() {
                       updateActiveCustomDraft({ notes: e.target.value })
                     }
                     placeholder="Eggless/less-sugar requests, school crest attachment reminder, or reception table styling..."
-                    className="mt-1.5 w-full rounded-xl border border-[#C89B54]/35 bg-[#FAF5EE]/65 px-3.5 py-2 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/65 px-3.5 py-2 text-sm text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                 </div>
               </div>
@@ -699,14 +699,14 @@ export function CustomCateringStudio() {
               <Tilt3DCard
                 maxTilt={5}
                 scale={1.008}
-                className="rounded-[2rem] border border-[#C89B54]/45 bg-gradient-to-br from-[#2C1810] via-[#3C2217] to-[#23120C] p-6 text-[#FAF5EE] shadow-patisserie"
+                className="rounded-[2rem] border border-[#C89B54]/45 bg-gradient-to-br from-[#2C1810] via-[#3C2217] to-[#23120C] p-6 text-[#FFFFFF] shadow-patisserie"
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-[#E6C587]/16 px-3 py-1 text-[11px] font-semibold text-[#E6C587]">
                     <Sparkles className="h-3.5 w-3.5" />
                     Live GH₵ Breakdown
                   </span>
-                  <span className="text-xs font-medium text-[#EED0C2]/80">
+                  <span className="text-xs font-medium text-[#DCEEFB]/80">
                     ~{formatGhsCompact(breakdown.costPerGuestGhs)} / guest
                   </span>
                 </div>
@@ -716,7 +716,7 @@ export function CustomCateringStudio() {
                     <h3 className="font-display text-3xl font-bold leading-tight">
                       {activeCustomDraft.eventType}
                     </h3>
-                    <p className="mt-0.5 text-xs text-[#EED0C2]/80">
+                    <p className="mt-0.5 text-xs text-[#DCEEFB]/80">
                       {activeCustomDraft.celebrantOrDetails.trim() ||
                         'Personalized by Jovisha Kitchen'}
                     </p>
@@ -734,7 +734,7 @@ export function CustomCateringStudio() {
                 {/* Serving Coverage Meter */}
                 <div className="mt-4 rounded-2xl bg-[#1D0F0A]/65 p-3">
                   <div className="flex items-center justify-between text-[11px]">
-                    <span className="flex items-center gap-1.5 text-[#EED0C2]/80">
+                    <span className="flex items-center gap-1.5 text-[#DCEEFB]/80">
                       <Users className="h-3.5 w-3.5 text-[#C89B54]" />
                       Serving Coverage ({breakdown.estimatedServings} vs{' '}
                       {activeCustomDraft.guestCount} guests)
@@ -749,7 +749,7 @@ export function CustomCateringStudio() {
                       {Math.min(100, coverageRatio)}%
                     </span>
                   </div>
-                  <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-[#FAF5EE]/15">
+                  <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-[#DCEEFB]/15">
                     <div
                       style={{ width: `${Math.min(100, coverageRatio)}%` }}
                       className={`h-full rounded-full transition-all duration-300 ${
@@ -763,10 +763,10 @@ export function CustomCateringStudio() {
                 <dl className="mt-4 space-y-2 border-t border-[#E6C587]/20 pt-4 text-xs">
                   {breakdown.cakeBaseGhs > 0 && (
                     <div className="flex items-start justify-between gap-3">
-                      <dt className="text-[#EED0C2]/85">
+                      <dt className="text-[#DCEEFB]/85">
                         {breakdown.cakeOption.label}
                       </dt>
-                      <dd className="shrink-0 font-semibold text-[#FAF5EE]">
+                      <dd className="shrink-0 font-semibold text-[#FFFFFF]">
                         {formatGhs(breakdown.cakeBaseGhs)}
                       </dd>
                     </div>
@@ -774,7 +774,7 @@ export function CustomCateringStudio() {
 
                   {breakdown.cakeBaseGhs > 0 && (
                     <div className="flex items-start justify-between gap-3">
-                      <dt className="text-[#EED0C2]/75">
+                      <dt className="text-[#DCEEFB]/75">
                         Finish: {breakdown.finishOption.label}
                       </dt>
                       <dd className="shrink-0 font-semibold text-[#E6C587]">
@@ -790,10 +790,10 @@ export function CustomCateringStudio() {
                       key={line.tray.id}
                       className="flex items-start justify-between gap-3"
                     >
-                      <dt className="text-[#EED0C2]/85">
+                      <dt className="text-[#DCEEFB]/85">
                         {line.quantity}× {line.tray.name}
                       </dt>
-                      <dd className="shrink-0 font-semibold text-[#FAF5EE]">
+                      <dd className="shrink-0 font-semibold text-[#FFFFFF]">
                         {formatGhs(line.lineTotalGhs)}
                       </dd>
                     </div>
@@ -807,12 +807,12 @@ export function CustomCateringStudio() {
                   )}
 
                   <div className="flex items-center justify-between gap-3 border-t border-[#E6C587]/15 pt-2">
-                    <dt className="text-[#EED0C2]/75">
+                    <dt className="text-[#DCEEFB]/75">
                       {activeCustomDraft.fulfillment === 'pickup'
                         ? 'Adenta Kitchen Pickup'
                         : selectedZone.label}
                     </dt>
-                    <dd className="shrink-0 font-semibold text-[#FAF5EE]">
+                    <dd className="shrink-0 font-semibold text-[#FFFFFF]">
                       {breakdown.deliveryFeeGhs === 0
                         ? 'FREE'
                         : formatGhs(breakdown.deliveryFeeGhs)}
@@ -820,21 +820,21 @@ export function CustomCateringStudio() {
                   </div>
 
                   {activeCustomDraft.eventDate && (
-                    <div className="flex items-center justify-between gap-3 text-[11px] text-[#EED0C2]/70">
+                    <div className="flex items-center justify-between gap-3 text-[11px] text-[#DCEEFB]/70">
                       <dt className="flex items-center gap-1">
                         <Calendar className="h-3 w-3 text-[#C89B54]" />
                         Event Date
                       </dt>
-                      <dd className="font-semibold text-[#FAF5EE]">
+                      <dd className="font-semibold text-[#FFFFFF]">
                         {activeCustomDraft.eventDate}
                       </dd>
                     </div>
                   )}
 
                   {activeCustomDraft.inscriptionText.trim() && (
-                    <div className="rounded-xl bg-[#FAF5EE]/8 px-3 py-2 text-[11px] text-[#E6C587]">
+                    <div className="rounded-xl bg-[#DCEEFB]/8 px-3 py-2 text-[11px] text-[#E6C587]">
                       Topper / Inscription:{' '}
-                      <span className="italic text-[#FAF5EE]">
+                      <span className="italic text-[#FFFFFF]">
                         &ldquo;{activeCustomDraft.inscriptionText.trim()}&rdquo;
                       </span>
                     </div>
@@ -850,7 +850,7 @@ export function CustomCateringStudio() {
                     className={`inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-semibold shadow-lg transition-all disabled:cursor-not-allowed disabled:opacity-45 ${
                       justAddedCustom
                         ? 'bg-[#2E7D4F] text-white'
-                        : 'bg-[#FAF5EE] text-[#2C1810] hover:bg-[#E6C587]'
+                        : 'bg-[#DCEEFB] text-[#2C1810] hover:bg-[#E6C587]'
                     }`}
                   >
                     {justAddedCustom ? (
@@ -901,7 +901,7 @@ export function CustomCateringStudio() {
               </Tilt3DCard>
 
               {/* Saved Custom Requests List */}
-              <div className="mt-6 rounded-[2rem] border border-[#C89B54]/30 bg-[#FFFDF9] p-5 shadow-xs sm:p-6">
+              <div className="mt-6 rounded-[2rem] border border-[#C6E2F7] bg-[#FFFFFF] p-5 shadow-xs sm:p-6">
                 <div className="flex items-center justify-between">
                   <h3 className="font-display text-2xl font-bold text-[#2C1810]">
                     Saved Custom Briefs
@@ -915,7 +915,7 @@ export function CustomCateringStudio() {
                 </p>
 
                 {savedCustomRequests.length === 0 ? (
-                  <div className="mt-4 rounded-2xl border border-dashed border-[#C89B54]/45 bg-[#FAF5EE]/60 p-5 text-center text-xs text-[#6B4A3D]">
+                  <div className="mt-4 rounded-2xl border border-dashed border-[#C89B54]/45 bg-[#DCEEFB]/60 p-5 text-center text-xs text-[#6B4A3D]">
                     No saved bespoke quotes yet. Configure your event package
                     above and add to bag or save locally.
                   </div>
@@ -951,11 +951,11 @@ export function CustomCateringStudio() {
                       return (
                         <li
                           key={req.id}
-                          className="rounded-2xl border border-[#C89B54]/25 bg-[#FAF5EE]/75 p-3.5"
+                          className="rounded-2xl border border-[#C6E2F7] bg-[#DCEEFB]/75 p-3.5"
                         >
                           <div className="flex items-start justify-between gap-2">
                             <div>
-                              <span className="inline-flex items-center gap-1 rounded-full bg-[#FFFDF9] px-2 py-0.5 text-[10px] font-semibold text-[#966B2B] ring-1 ring-[#C89B54]/30">
+                              <span className="inline-flex items-center gap-1 rounded-full bg-[#FFFFFF] px-2 py-0.5 text-[10px] font-semibold text-[#966B2B] ring-1 ring-[#C6E2F7]">
                                 <CheckCircle2 className="h-3 w-3 text-[#A83B57]" />
                                 {req.status}
                               </span>
@@ -1008,7 +1008,7 @@ export function CustomCateringStudio() {
                                   notes: req.notes,
                                 })
                               }
-                              className="cursor-pointer rounded-full bg-[#FFFDF9] px-3 py-1 text-[11px] font-semibold text-[#2C1810] ring-1 ring-[#C89B54]/35 hover:bg-[#2C1810] hover:text-[#FAF5EE]"
+                              className="cursor-pointer rounded-full bg-[#FFFFFF] px-3 py-1 text-[11px] font-semibold text-[#2C1810] ring-1 ring-[#C6E2F7] hover:bg-[#2C1810] hover:text-[#FFFFFF]"
                             >
                               Load
                             </button>
@@ -1016,7 +1016,7 @@ export function CustomCateringStudio() {
                             <button
                               type="button"
                               onClick={() => addCustomOrderToBag(req)}
-                              className="cursor-pointer rounded-full bg-[#2C1810] px-3 py-1 text-[11px] font-semibold text-[#FAF5EE] hover:bg-[#43251A]"
+                              className="cursor-pointer rounded-full bg-[#2C1810] px-3 py-1 text-[11px] font-semibold text-[#FFFFFF] hover:bg-[#43251A]"
                             >
                               + Add to Bag
                             </button>

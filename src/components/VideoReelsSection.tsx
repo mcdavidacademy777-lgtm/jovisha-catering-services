@@ -136,7 +136,7 @@ function ReelCard({
                 onClick={() =>
                   setViewMode((mode) => (mode === 'video' ? 'photo' : 'video'))
                 }
-                className="inline-flex cursor-pointer items-center gap-1 rounded-full bg-[#FAF5EE]/92 px-2.5 py-1 text-[10px] font-semibold text-[#2C1810] shadow transition-colors hover:bg-[#E6C587]"
+                className="inline-flex cursor-pointer items-center gap-1 rounded-full bg-[#FFFFFF]/95 px-2.5 py-1 text-[10px] font-semibold text-[#2C1810] shadow transition-colors hover:bg-[#E6C587]"
                 title="Switch between .mp4 clip and photo"
               >
                 {showPhoto ? (
@@ -161,7 +161,7 @@ function ReelCard({
                 type="button"
                 onClick={toggleMute}
                 aria-label={isMuted ? 'Unmute video' : 'Mute video'}
-                className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-[#2C1810]/85 text-[#FAF5EE] backdrop-blur-md transition-colors hover:bg-[#A83B57]"
+                className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full bg-[#2C1810]/85 text-[#FFFFFF] backdrop-blur-md transition-colors hover:bg-[#A83B57]"
               >
                 {isMuted ? (
                   <VolumeX className="h-3.5 w-3.5" />
@@ -186,7 +186,7 @@ function ReelCard({
         </div>
 
         {/* Info & Quick-Order Footer */}
-        <div className="flex flex-1 flex-col px-1 pb-1 pt-3.5 text-[#FAF5EE]">
+        <div className="flex flex-1 flex-col px-1 pb-1 pt-3.5 text-[#FFFFFF]">
           <div className="flex items-start justify-between gap-2">
             <h3 className="font-display text-2xl font-bold leading-tight">
               {reel.title}
@@ -197,7 +197,7 @@ function ReelCard({
               )}
             </span>
           </div>
-          <p className="mt-1 text-xs leading-relaxed text-[#EED0C2]/80">
+          <p className="mt-1 text-xs leading-relaxed text-[#DCEEFB]/85">
             {reel.subtitle}
           </p>
 
@@ -208,7 +208,7 @@ function ReelCard({
                 value={selectedVariant.id}
                 onChange={(e) => setSelectedVariantId(e.target.value)}
                 aria-label={`Select pack or size for ${reel.title}`}
-                className="w-full cursor-pointer rounded-xl border border-[#E6C587]/28 bg-[#2C1810] px-2.5 py-2 text-[11px] font-medium text-[#FAF5EE] focus:border-[#E6C587] focus:outline-none"
+                className="w-full cursor-pointer rounded-xl border border-[#E6C587]/28 bg-[#2C1810] px-2.5 py-2 text-[11px] font-medium text-[#FFFFFF] focus:border-[#E6C587] focus:outline-none"
               >
                 {linkedProduct.variants.map((variant) => (
                   <option key={variant.id} value={variant.id}>
@@ -222,7 +222,7 @@ function ReelCard({
                 value={quickNote}
                 onChange={(e) => setQuickNote(e.target.value)}
                 placeholder="Optional inscription / flavor note..."
-                className="w-full rounded-xl border border-[#E6C587]/22 bg-[#2C1810]/70 px-2.5 py-1.5 text-[11px] text-[#FAF5EE] placeholder:text-[#EED0C2]/45 focus:border-[#E6C587] focus:outline-none"
+                className="w-full rounded-xl border border-[#E6C587]/22 bg-[#2C1810]/70 px-2.5 py-1.5 text-[11px] text-[#FFFFFF] placeholder:text-[#DCEEFB]/50 focus:border-[#E6C587] focus:outline-none"
               />
             </div>
           )}
@@ -281,7 +281,7 @@ export function VideoReelsSection({
   return (
     <section
       id="kitchen-reels"
-      className="relative overflow-hidden bg-[#2C1810] py-20 text-[#FAF5EE]"
+      className="relative overflow-hidden bg-[#2C1810] py-20 text-[#FFFFFF]"
     >
       {/* Ambient champagne gold glow */}
       <div
@@ -303,7 +303,7 @@ export function VideoReelsSection({
             <h2 className="mt-2 font-display text-4xl font-bold sm:text-5xl">
               Watch, Customize &amp; Add Directly From Our Reels
             </h2>
-            <p className="mt-2 max-w-2xl text-sm text-[#EED0C2]/80 sm:text-base">
+            <p className="mt-2 max-w-2xl text-sm text-[#DCEEFB]/85 sm:text-base">
               Toggle between photos and .mp4 showcase clips, pick your preferred
               cake size or pastry tray in GH₵, add a quick note, and drop
               straight into your bag.

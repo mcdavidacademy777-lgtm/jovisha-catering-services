@@ -172,7 +172,7 @@ export function CatalogSection({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search cakes, loaves, parfaits, pies..."
-                className="w-full rounded-full border border-[#C89B54]/35 bg-[#FFFDF9] py-2.5 pl-10 pr-8 text-sm text-[#2C1810] placeholder:text-[#8E6F62] focus:border-[#A83B57] focus:outline-none"
+                className="w-full rounded-full border border-[#C6E2F7] bg-[#FFFFFF] py-2.5 pl-10 pr-8 text-sm text-[#2C1810] placeholder:text-[#8E6F62] focus:border-[#A83B57] focus:outline-none"
               />
               {searchQuery && (
                 <button
@@ -192,7 +192,7 @@ export function CatalogSection({
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value as SortOption)}
                 aria-label="Sort menu items"
-                className="cursor-pointer appearance-none rounded-full border border-[#C89B54]/35 bg-[#FFFDF9] py-2.5 pl-8 pr-7 text-xs font-semibold text-[#2C1810] focus:border-[#A83B57] focus:outline-none"
+                className="cursor-pointer appearance-none rounded-full border border-[#C6E2F7] bg-[#FFFFFF] py-2.5 pl-8 pr-7 text-xs font-semibold text-[#2C1810] focus:border-[#A83B57] focus:outline-none"
               >
                 <option value="featured">Sort: Featured</option>
                 <option value="category">Sort: Category</option>
@@ -207,7 +207,7 @@ export function CatalogSection({
               className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full border px-3.5 py-2.5 text-xs font-semibold transition-all ${
                 onlyFavorites
                   ? 'border-[#A83B57] bg-[#A83B57] text-white shadow-xs'
-                  : 'border-[#C89B54]/35 bg-[#FFFDF9] text-[#4A2B1F] hover:border-[#A83B57]/50'
+                  : 'border-[#C6E2F7] bg-[#FFFFFF] text-[#4A2B1F] hover:border-[#A83B57]/50'
               }`}
             >
               <Heart
@@ -229,8 +229,8 @@ export function CatalogSection({
                 onClick={() => onSelectCategory(category.id)}
                 className={`inline-flex cursor-pointer items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold transition-all duration-300 ${
                   isActive
-                    ? 'bg-[#2C1810] text-[#FAF5EE] shadow-patisserie'
-                    : 'border border-[#C89B54]/30 bg-[#FFFDF9] text-[#4A2B1F] hover:-translate-y-0.5 hover:border-[#A83B57]/45 hover:text-[#A83B57]'
+                    ? 'bg-[#2C1810] text-[#FFFFFF] shadow-patisserie'
+                    : 'border border-[#C6E2F7] bg-[#FFFFFF] text-[#4A2B1F] hover:-translate-y-0.5 hover:border-[#A83B57]/45 hover:text-[#A83B57]'
                 }`}
               >
                 <span>{category.shortLabel}</span>
@@ -238,7 +238,7 @@ export function CatalogSection({
                   className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${
                     isActive
                       ? 'bg-[#A83B57] text-white'
-                      : 'bg-[#FAF5EE] text-[#725042]'
+                      : 'bg-[#DCEEFB] text-[#4A2B1F]'
                   }`}
                 >
                   {categoryCounts[category.id] ?? 0}
@@ -249,7 +249,7 @@ export function CatalogSection({
         </div>
 
         {/* Price Band Filter + Live Count Strip */}
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#C89B54]/22 bg-[#FFFDF9]/80 px-4 py-2.5">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#C6E2F7] bg-[#FFFFFF]/90 px-4 py-2.5">
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#725042]">
               <SlidersHorizontal className="h-3.5 w-3.5 text-[#C89B54]" />
@@ -265,7 +265,7 @@ export function CatalogSection({
                   className={`cursor-pointer rounded-full px-3 py-1 text-xs font-semibold transition-all ${
                     selected
                       ? 'bg-[#A83B57] text-white'
-                      : 'bg-[#FAF5EE] text-[#5C3D30] hover:bg-[#F3E2D8]'
+                      : 'bg-[#DCEEFB]/75 text-[#2C1810] hover:bg-[#C6E2F7]'
                   }`}
                 >
                   {option.label}
@@ -294,7 +294,7 @@ export function CatalogSection({
 
         {/* Dedicated Wedding Banner when viewing Wedding tab */}
         {activeCategory === 'wedding-tiered' && (
-          <div className="mt-8 flex flex-col justify-between gap-4 rounded-3xl border border-[#C89B54]/45 bg-gradient-to-r from-[#FFFDF9] via-[#F7EBE2] to-[#F3E2D8] p-5 shadow-xs sm:flex-row sm:items-center sm:p-6">
+          <div className="mt-8 flex flex-col justify-between gap-4 rounded-3xl border border-[#C6E2F7] bg-gradient-to-r from-[#FFFFFF] via-[#EDF6FD] to-[#DCEEFB] p-5 shadow-xs sm:flex-row sm:items-center sm:p-6">
             <div className="flex items-start gap-3.5">
               <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#2C1810] text-[#E6C587]">
                 <Camera className="h-5 w-5" />
@@ -306,11 +306,11 @@ export function CatalogSection({
                 <p className="mt-1 text-sm text-[#5C3D30]">
                   These cards match our exact storefront aspect ratio and 3D
                   tilt framing. Drop wedding photos into{' '}
-                  <code className="rounded bg-[#FFFDF9] px-1.5 py-0.5 font-mono text-xs text-[#A83B57]">
+                  <code className="rounded bg-[#FFFFFF] px-1.5 py-0.5 font-mono text-xs text-[#A83B57]">
                     public/assets/cakes/
                   </code>{' '}
                   (e.g.,{' '}
-                  <code className="rounded bg-[#FFFDF9] px-1.5 py-0.5 font-mono text-xs text-[#2C1810]">
+                  <code className="rounded bg-[#FFFFFF] px-1.5 py-0.5 font-mono text-xs text-[#2C1810]">
                     wedding-ivory-2-tier.jpeg
                   </code>
                   ) and run <code className="font-mono text-xs">npm run scan:media</code>{' '}
@@ -341,7 +341,7 @@ export function CatalogSection({
             ))}
           </div>
         ) : (
-          <div className="mt-10 rounded-3xl border border-dashed border-[#C89B54]/50 bg-[#FFFDF9] p-12 text-center">
+          <div className="mt-10 rounded-3xl border border-dashed border-[#C6E2F7] bg-[#FFFFFF] p-12 text-center">
             <p className="font-display text-3xl font-bold text-[#2C1810]">
               No matching creations found
             </p>
@@ -352,7 +352,7 @@ export function CatalogSection({
             <button
               type="button"
               onClick={resetAllFilters}
-              className="mt-5 cursor-pointer rounded-full bg-[#2C1810] px-5 py-2.5 text-xs font-semibold text-[#FAF5EE]"
+              className="mt-5 cursor-pointer rounded-full bg-[#2C1810] px-5 py-2.5 text-xs font-semibold text-[#FFFFFF]"
             >
               Show Full Menu
             </button>
@@ -363,7 +363,7 @@ export function CatalogSection({
         {activeCategory !== 'wedding-tiered' && weddingProducts.length > 0 && (
           <div
             id="wedding-collection"
-            className="mt-20 rounded-[2.25rem] border border-[#C89B54]/35 bg-gradient-to-br from-[#FFFDF9] via-[#FAF2E8] to-[#F3E2D8] p-6 shadow-patisserie sm:p-10"
+            className="mt-20 rounded-[2.25rem] border border-[#C6E2F7] bg-gradient-to-br from-[#FFFFFF] via-[#EDF6FD] to-[#DCEEFB] p-6 shadow-patisserie sm:p-10"
           >
             <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
               <div>
@@ -383,7 +383,7 @@ export function CatalogSection({
               <button
                 type="button"
                 onClick={() => onSelectCategory('wedding-tiered')}
-                className="shrink-0 cursor-pointer rounded-full border border-[#2C1810]/20 bg-[#FFFDF9] px-5 py-2.5 text-xs font-semibold text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FAF5EE]"
+                className="shrink-0 cursor-pointer rounded-full border border-[#2C1810]/20 bg-[#FFFFFF] px-5 py-2.5 text-xs font-semibold text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FFFFFF]"
               >
                 Filter Wedding Category ({weddingProducts.length})
               </button>

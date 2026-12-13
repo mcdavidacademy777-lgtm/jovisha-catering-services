@@ -154,19 +154,19 @@ export function HeroStage3D({
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-[#C89B54]/20 pb-16 pt-8 sm:pb-20 sm:pt-12 lg:pb-24"
+      className="relative overflow-hidden border-b border-[#C6E2F7] pb-16 pt-8 sm:pb-20 sm:pt-12 lg:pb-24"
     >
       {/* Decorative atmospheric blobs */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-0 -z-10 h-[560px] w-[820px] -translate-x-1/2 rounded-full bg-gradient-to-b from-[#EED0C2]/55 via-[#E6C587]/22 to-transparent blur-3xl"
+        className="pointer-events-none absolute left-1/2 top-0 -z-10 h-[560px] w-[820px] -translate-x-1/2 rounded-full bg-gradient-to-b from-[#FFFFFF]/80 via-[#C6E2F7]/50 to-transparent blur-3xl"
       />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left Editorial Column */}
           <div className="lg:col-span-6">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#C89B54]/45 bg-[#FFFDF9]/92 px-3.5 py-1.5 text-xs font-semibold text-[#4A2B1F] shadow-xs">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/95 px-3.5 py-1.5 text-xs font-semibold text-[#4A2B1F] shadow-xs">
               <Sparkles className="h-3.5 w-3.5 text-[#A83B57]" />
               <span>Baked Fresh Daily in Adenta, Accra</span>
               <span className="h-1 w-1 rounded-full bg-[#C89B54]" />
@@ -199,7 +199,7 @@ export function HeroStage3D({
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <a
                 href="#catalog"
-                className="gold-shimmer-line relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-[#2C1810] px-6 py-3.5 text-sm font-semibold text-[#FAF5EE] shadow-patisserie transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#43251A]"
+                className="gold-shimmer-line relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-[#2C1810] px-6 py-3.5 text-sm font-semibold text-[#FFFFFF] shadow-patisserie transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#43251A]"
               >
                 <span>Explore Full Menu</span>
                 <ArrowRight className="h-4 w-4 text-[#E6C587]" />
@@ -207,7 +207,7 @@ export function HeroStage3D({
 
               <a
                 href="#custom-studio"
-                className="inline-flex items-center gap-2 rounded-full border border-[#A83B57]/40 bg-[#FFFDF9] px-5 py-3.5 text-sm font-semibold text-[#A83B57] shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#F7E0E6]/60"
+                className="inline-flex items-center gap-2 rounded-full border border-[#A83B57]/40 bg-[#FFFFFF] px-5 py-3.5 text-sm font-semibold text-[#A83B57] shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#F7E0E6]/65"
               >
                 <Sparkles className="h-4 w-4" />
                 <span>Custom Cake Studio</span>
@@ -217,7 +217,7 @@ export function HeroStage3D({
                 href={BRAND_INFO.whatsappUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-[#C89B54]/45 bg-[#FAF5EE] px-4 py-3.5 text-sm font-semibold text-[#4A2B1F] transition-all hover:border-[#2C1810]/40 hover:bg-[#FFFDF9]"
+                className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/90 px-4 py-3.5 text-sm font-semibold text-[#4A2B1F] transition-all hover:border-[#2C1810]/40 hover:bg-[#FFFFFF]"
               >
                 <MessageCircle className="h-4 w-4 text-[#A83B57]" />
                 <span>{BRAND_INFO.phoneDisplay}</span>
@@ -238,7 +238,7 @@ export function HeroStage3D({
                     onClick={() =>
                       onJumpToCategory(category.id as ProductCategory)
                     }
-                    className="group inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#C89B54]/35 bg-[#FFFDF9]/90 px-3.5 py-2 text-xs font-semibold text-[#2C1810] shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#A83B57] hover:bg-[#2C1810] hover:text-[#FAF5EE]"
+                    className="group inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/95 px-3.5 py-2 text-xs font-semibold text-[#2C1810] shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#A83B57] hover:bg-[#2C1810] hover:text-[#FFFFFF]"
                   >
                     <span>{category.shortLabel}</span>
                     <ArrowRight className="h-3 w-3 text-[#C89B54] transition-transform group-hover:translate-x-0.5 group-hover:text-[#E6C587]" />
@@ -258,7 +258,7 @@ export function HeroStage3D({
             <div className="relative mx-auto w-full max-w-lg">
               {/* Interactive Stage Depth Hint + Prev/Next */}
               <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFFDF9]/90 px-3 py-1 text-[11px] font-semibold text-[#6B4A3D] ring-1 ring-[#C89B54]/30">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFFFFF]/95 px-3 py-1 text-[11px] font-semibold text-[#4A2B1F] ring-1 ring-[#C6E2F7]">
                   <Sparkles className="h-3 w-3 text-[#C89B54]" />
                   {currentEntry.pillarLabel} · {activeIndex + 1}/
                   {featuredEntries.length}
@@ -293,7 +293,7 @@ export function HeroStage3D({
                     type="button"
                     onClick={() => selectIndex(activeIndex - 1)}
                     aria-label="Previous signature creation"
-                    className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#C89B54]/40 bg-[#FFFDF9] text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FAF5EE]"
+                    className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#C6E2F7] bg-[#FFFFFF] text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FFFFFF]"
                   >
                     <ChevronLeft className="h-4 w-4" />
                   </button>
@@ -301,7 +301,7 @@ export function HeroStage3D({
                     type="button"
                     onClick={() => selectIndex(activeIndex + 1)}
                     aria-label="Next signature creation"
-                    className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#C89B54]/40 bg-[#FFFDF9] text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FAF5EE]"
+                    className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#C6E2F7] bg-[#FFFFFF] text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FFFFFF]"
                   >
                     <ChevronRight className="h-4 w-4" />
                   </button>
@@ -315,9 +315,9 @@ export function HeroStage3D({
                   maxTilt={11}
                   scale={1.02}
                   perspective={1250}
-                  className="rounded-[2.1rem] border border-[#C89B54]/40 bg-[#FFFDF9] p-3 shadow-patisserie"
+                  className="rounded-[2.1rem] border border-[#C6E2F7] bg-[#FFFFFF] p-3 shadow-patisserie"
                 >
-                  <div className="preserve-3d relative overflow-hidden rounded-[1.55rem] bg-[#F3E2D8]">
+                  <div className="preserve-3d relative overflow-hidden rounded-[1.55rem] bg-[#DCEEFB]">
                     <div className="aspect-[4/4.25] w-full overflow-hidden">
                       {effectiveMediaMode === 'video' && heroVideo ? (
                         <video
@@ -346,14 +346,14 @@ export function HeroStage3D({
                     )}
 
                     {/* Floating 3D top-left badge */}
-                    <div className="translate-z-28 absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-[#FAF5EE]/92 px-3 py-1.5 text-xs font-semibold text-[#2C1810] shadow-md backdrop-blur-md">
+                    <div className="translate-z-28 absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-[#FFFFFF]/94 px-3 py-1.5 text-xs font-semibold text-[#2C1810] shadow-md backdrop-blur-md">
                       <Award className="h-3.5 w-3.5 text-[#C89B54]" />
                       <span>{currentEntry.accentPitch}</span>
                     </div>
 
                     {/* Floating 3D bottom info bar */}
                     {effectiveMediaMode === 'image' && currentHero && (
-                      <div className="translate-z-40 absolute inset-x-4 bottom-4 flex flex-col gap-3 text-[#FAF5EE] sm:flex-row sm:items-end sm:justify-between">
+                      <div className="translate-z-40 absolute inset-x-4 bottom-4 flex flex-col gap-3 text-[#FFFFFF] sm:flex-row sm:items-end sm:justify-between">
                         <div className="min-w-0">
                           <p className="text-[11px] font-semibold uppercase tracking-widest text-[#E6C587]">
                             {currentEntry.pillarLabel}
@@ -361,7 +361,7 @@ export function HeroStage3D({
                           <h2 className="font-display text-2xl font-bold leading-tight sm:text-[1.75rem]">
                             {currentHero.name}
                           </h2>
-                          <p className="mt-0.5 text-xs text-[#F3E2D8]/90">
+                          <p className="mt-0.5 text-xs text-[#DCEEFB]/95">
                             {currentHero.unitLabel} ·{' '}
                             <strong className="text-[#E6C587]">
                               {formatGhsCompact(currentHero.priceGhs)}
@@ -376,7 +376,7 @@ export function HeroStage3D({
                             className={`inline-flex cursor-pointer items-center gap-1 rounded-full px-3.5 py-2 text-xs font-semibold shadow-lg transition-all ${
                               quickAddedId === currentHero.id
                                 ? 'bg-[#2E7D4F] text-white'
-                                : 'bg-[#FAF5EE] text-[#2C1810] hover:bg-[#E6C587]'
+                                : 'bg-[#FFFFFF] text-[#2C1810] hover:bg-[#E6C587]'
                             }`}
                           >
                             {quickAddedId === currentHero.id ? (
@@ -413,7 +413,7 @@ export function HeroStage3D({
                     )}px, ${(-parallax.y * 14).toFixed(1)}px, 45px)`,
                     transition: 'transform 220ms cubic-bezier(0.22, 1, 0.36, 1)',
                   }}
-                  className="pointer-events-none absolute right-3 top-3 z-20 hidden h-20 w-20 overflow-hidden rounded-full border-4 border-[#FAF5EE] bg-[#EED0C2] shadow-gold-glow sm:block"
+                  className="pointer-events-none absolute right-3 top-3 z-20 hidden h-20 w-20 overflow-hidden rounded-full border-4 border-[#FFFFFF] bg-[#FFFFFF] ring-2 ring-[#C89B54]/70 shadow-gold-glow sm:block"
                 >
                   <img
                     src={BRAND_INFO.logoSrc}
@@ -433,7 +433,7 @@ export function HeroStage3D({
                       transition:
                         'transform 240ms cubic-bezier(0.22, 1, 0.36, 1)',
                     }}
-                    className="group absolute left-3 top-[4.75rem] z-20 hidden w-40 overflow-hidden rounded-2xl border border-[#C89B54]/55 bg-[#2C1810]/95 p-1.5 text-[#FAF5EE] shadow-patisserie backdrop-blur-md transition-colors hover:border-[#E6C587] sm:block xl:-left-6 xl:w-44"
+                    className="group absolute left-3 top-[4.75rem] z-20 hidden w-40 overflow-hidden rounded-2xl border border-[#C89B54]/55 bg-[#2C1810]/95 p-1.5 text-[#FFFFFF] shadow-patisserie backdrop-blur-md transition-colors hover:border-[#E6C587] sm:block xl:-left-6 xl:w-44"
                   >
                     <div className="relative h-20 w-full overflow-hidden rounded-xl bg-black">
                       <video
@@ -464,7 +464,7 @@ export function HeroStage3D({
               {ambientReel && (
                 <a
                   href="#kitchen-reels"
-                  className="mt-3 flex items-center justify-between gap-3 rounded-2xl border border-[#C89B54]/40 bg-[#2C1810] px-3.5 py-2.5 text-[#FAF5EE] shadow-sm sm:hidden"
+                  className="mt-3 flex items-center justify-between gap-3 rounded-2xl border border-[#C89B54]/40 bg-[#2C1810] px-3.5 py-2.5 text-[#FFFFFF] shadow-sm sm:hidden"
                 >
                   <div className="flex min-w-0 items-center gap-2.5">
                     <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#A83B57] text-white">
@@ -497,11 +497,11 @@ export function HeroStage3D({
                       onClick={() => selectIndex(idx)}
                       className={`group flex min-w-0 w-full cursor-pointer flex-col items-center gap-1.5 overflow-hidden rounded-2xl border p-1.5 text-center transition-all duration-300 ${
                         isActive
-                          ? '-translate-y-0.5 border-[#A83B57] bg-[#FFFDF9] shadow-gold-glow ring-1 ring-[#A83B57]/25'
-                          : 'border-[#C89B54]/28 bg-[#FFFDF9]/80 opacity-85 hover:opacity-100'
+                          ? '-translate-y-0.5 border-[#A83B57] bg-[#FFFFFF] shadow-gold-glow ring-1 ring-[#A83B57]/25'
+                          : 'border-[#C6E2F7] bg-[#FFFFFF]/88 opacity-90 hover:opacity-100'
                       }`}
                     >
-                      <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#F3E2D8]">
+                      <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-[#DCEEFB]">
                         {thumb && (
                           <img
                             src={thumb.src}
@@ -526,9 +526,9 @@ export function HeroStage3D({
         </div>
 
         {/* Service Highlights Ribbon */}
-        <div className="mt-14 grid gap-3 rounded-3xl border border-[#C89B54]/25 bg-[#FFFDF9]/88 p-4 shadow-xs sm:grid-cols-3 sm:p-5">
+        <div className="mt-14 grid gap-3 rounded-3xl border border-[#C6E2F7] bg-[#FFFFFF]/95 p-4 shadow-xs sm:grid-cols-3 sm:p-5">
           <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#F3E2D8] text-[#A83B57]">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#DCEEFB] text-[#A83B57]">
               <Truck className="h-5 w-5" />
             </div>
             <div>
@@ -542,7 +542,7 @@ export function HeroStage3D({
           </div>
 
           <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#F3E2D8] text-[#966B2B]">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#DCEEFB] text-[#966B2B]">
               <Clock className="h-5 w-5" />
             </div>
             <div>
@@ -556,7 +556,7 @@ export function HeroStage3D({
           </div>
 
           <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#F3E2D8] text-[#2C1810]">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#DCEEFB] text-[#2C1810]">
               <MapPin className="h-5 w-5" />
             </div>
             <div>

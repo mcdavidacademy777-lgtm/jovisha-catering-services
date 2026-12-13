@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ivory: #FAF5EE;
-  --color-ivory-soft: #FFFDF9;
-  --color-cream-blush: #F3E2D8;
-  --color-logo-blush: #EED0C2;
+  --color-ice: #DCEEFB;
+  --color-ice-soft: #EDF6FD;
+  --color-ice-border: #C6E2F7;
+  --color-surface: #FFFFFF;
   --color-cocoa: #2C1810;
   --color-cocoa-mid: #4A2B1F;
   --color-cocoa-soft: #725042;
@@ -24,12 +24,13 @@
     scroll-behavior: smooth;
     overflow-x: clip;
     font-family: var(--font-sans);
-    background-color: var(--color-ivory);
+    background-color: var(--color-ice);
     color: var(--color-cocoa);
   }
 
   body {
     overflow-x: clip;
+    background-color: var(--color-ice);
   }
 
   section[id],
@@ -54,21 +55,21 @@
 /* Layered luxury shadows & 3D perspective depth */
 .shadow-patisserie {
   box-shadow:
-    0 2px 6px rgba(44, 24, 16, 0.04),
-    0 12px 28px -8px rgba(44, 24, 16, 0.12),
-    0 28px 54px -20px rgba(44, 24, 16, 0.16);
+    0 2px 6px rgba(44, 24, 16, 0.05),
+    0 12px 28px -8px rgba(44, 24, 16, 0.11),
+    0 28px 54px -20px rgba(44, 24, 16, 0.14);
 }
 
 .shadow-patisserie-hover {
   box-shadow:
     0 4px 12px rgba(44, 24, 16, 0.06),
-    0 20px 40px -10px rgba(44, 24, 16, 0.18),
+    0 20px 40px -10px rgba(44, 24, 16, 0.16),
     0 38px 70px -18px rgba(168, 59, 87, 0.14);
 }
 
 .shadow-gold-glow {
   box-shadow:
-    0 10px 30px -8px rgba(200, 155, 84, 0.36),
+    0 10px 30px -8px rgba(200, 155, 84, 0.34),
     0 2px 8px rgba(44, 24, 16, 0.08);
 }
 
@@ -149,21 +150,21 @@
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(255, 253, 249, 0.45),
+    rgba(255, 255, 255, 0.45),
     transparent
   );
   transform: translateX(-120%) skewX(-18deg);
   animation: shimmerSweep 4.5s ease-in-out infinite;
 }
 
-/* Warm subtle patisserie backdrop mesh */
+/* Crisp ice sky-blue patisserie backdrop mesh */
 .bakery-mesh-bg {
-  background-color: #FAF5EE;
+  background-color: #DCEEFB;
   background-image:
-    radial-gradient(at 8% 12%, rgba(238, 208, 194, 0.48) 0px, transparent 48%),
-    radial-gradient(at 92% 18%, rgba(200, 155, 84, 0.16) 0px, transparent 42%),
-    radial-gradient(at 80% 88%, rgba(168, 59, 87, 0.10) 0px, transparent 45%),
-    radial-gradient(at 14% 84%, rgba(230, 197, 135, 0.18) 0px, transparent 40%);
+    radial-gradient(at 8% 12%, rgba(255, 255, 255, 0.72) 0px, transparent 48%),
+    radial-gradient(at 92% 16%, rgba(198, 226, 247, 0.75) 0px, transparent 44%),
+    radial-gradient(at 82% 86%, rgba(168, 59, 87, 0.07) 0px, transparent 44%),
+    radial-gradient(at 14% 84%, rgba(200, 155, 84, 0.11) 0px, transparent 40%);
 }
 
 /* Custom sleek scrollbar */
@@ -173,13 +174,13 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #F3E8DC;
+  background: #DCEEFB;
 }
 
 ::-webkit-scrollbar-thumb {
   background: #C89B54;
   border-radius: 9999px;
-  border: 2px solid #F3E8DC;
+  border: 2px solid #DCEEFB;
 }
 
 ::-webkit-scrollbar-thumb:hover {

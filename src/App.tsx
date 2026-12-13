@@ -122,7 +122,7 @@ function StorefrontContent() {
         <div
           role="status"
           aria-live="polite"
-          className="animate-fade-up fixed bottom-16 left-1/2 z-50 flex w-[calc(100%-2rem)] max-w-md -translate-x-1/2 items-center justify-center gap-2 rounded-full border border-[#E6C587]/45 bg-[#2C1810] px-5 py-3 text-center text-xs font-semibold text-[#FAF5EE] shadow-2xl sm:bottom-5 sm:w-auto"
+          className="animate-fade-up fixed bottom-16 left-1/2 z-50 flex w-[calc(100%-2rem)] max-w-md -translate-x-1/2 items-center justify-center gap-2 rounded-full border border-[#E6C587]/45 bg-[#2C1810] px-5 py-3 text-center text-xs font-semibold text-white shadow-2xl sm:bottom-5 sm:w-auto"
         >
           <CheckCircle2 className="h-4 w-4 shrink-0 text-[#E6C587]" />
           <span>{toast.text}</span>

@@ -14,7 +14,7 @@ export function WeddingPlaceholderArtwork({
   const tiers = meta?.tierCount ?? 3;
 
   return (
-    <div className="relative flex h-full w-full flex-col items-center justify-between overflow-hidden bg-gradient-to-br from-[#FBF4EB] via-[#F4E3D7] to-[#EAD0C2] p-5 text-center">
+    <div className="relative flex h-full w-full flex-col items-center justify-between overflow-hidden bg-gradient-to-br from-[#FFFFFF] via-[#EDF6FD] to-[#DCEEFB] p-5 text-center">
       {/* Subtle architectural frame lines */}
       <div
         aria-hidden="true"
@@ -31,11 +31,11 @@ export function WeddingPlaceholderArtwork({
 
       {/* Top slot tag */}
       <div className="relative z-10 flex w-full items-center justify-between text-[11px] font-medium tracking-wide text-[#5B392B]">
-        <span className="inline-flex items-center gap-1 rounded-full bg-[#FFFDF9]/85 px-2.5 py-1 shadow-xs ring-1 ring-[#C89B54]/30">
+        <span className="inline-flex items-center gap-1 rounded-full bg-[#FFFFFF]/92 px-2.5 py-1 shadow-xs ring-1 ring-[#C6E2F7]">
           <Camera className="h-3 w-3 text-[#A83B57]" />
           Photo Slot {meta?.slotCode ?? 'WED'}
         </span>
-        <span className="rounded-full bg-[#2C1810]/85 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#F4E3D7]">
+        <span className="rounded-full bg-[#2C1810]/88 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#FFFFFF]">
           {tiers}-Tier
         </span>
       </div>
@@ -69,7 +69,7 @@ export function WeddingPlaceholderArtwork({
           <ellipse cx="90" cy="134" rx="64" ry="8" fill="#E6C587" fillOpacity="0.55" />
           <path
             d="M34 130H146C146 135 128 139 90 139C52 139 34 135 34 130Z"
-            fill="#FFFDF9"
+            fill="#FFFFFF"
             stroke="#4A2B1F"
             strokeWidth="1.8"
           />
@@ -81,7 +81,7 @@ export function WeddingPlaceholderArtwork({
             width="96"
             height="34"
             rx="6"
-            fill="#FFFDF9"
+            fill="#FFFFFF"
             stroke="#4A2B1F"
             strokeWidth="1.8"
           />
@@ -99,7 +99,7 @@ export function WeddingPlaceholderArtwork({
             width="68"
             height="30"
             rx="5"
-            fill="#FFFDF9"
+            fill="#FFFFFF"
             stroke="#4A2B1F"
             strokeWidth="1.8"
           />
@@ -120,7 +120,7 @@ export function WeddingPlaceholderArtwork({
                 width="42"
                 height="26"
                 rx="4.5"
-                fill="#FFFDF9"
+                fill="#FFFFFF"
                 stroke="#4A2B1F"
                 strokeWidth="1.8"
               />
@@ -138,7 +138,7 @@ export function WeddingPlaceholderArtwork({
               width="26"
               height="18"
               rx="4"
-              fill="#FFFDF9"
+              fill="#FFFFFF"
               stroke="#4A2B1F"
               strokeWidth="1.6"
             />
@@ -177,7 +177,7 @@ export function WeddingPlaceholderArtwork({
 
       {/* Bottom drop-in hint */}
       {!compact && (
-        <div className="relative z-10 w-full rounded-xl bg-[#FFFDF9]/85 px-3 py-2 text-left ring-1 ring-[#C89B54]/30">
+        <div className="relative z-10 w-full rounded-xl bg-[#FFFFFF]/92 px-3 py-2 text-left ring-1 ring-[#C6E2F7]">
           <div className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-[#966B2B]">
             <Sparkles className="h-3 w-3" />
             Ready For Studio Photography

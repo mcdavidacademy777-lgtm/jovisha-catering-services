@@ -71,7 +71,7 @@ export function ProductCard({
     <Tilt3DCard
       maxTilt={8}
       scale={1.02}
-      className="group h-full rounded-[1.75rem] border border-[#C89B54]/28 bg-[#FFFDF9] shadow-patisserie transition-shadow duration-300 hover:shadow-patisserie-hover"
+      className="group h-full rounded-[1.75rem] border border-[#C6E2F7] bg-[#FFFFFF] shadow-patisserie transition-shadow duration-300 hover:shadow-patisserie-hover"
     >
       <article
         onMouseEnter={handleCardMouseEnter}
@@ -79,7 +79,7 @@ export function ProductCard({
         className="preserve-3d flex h-full flex-col overflow-hidden rounded-[1.75rem]"
       >
         {/* Uniform Visual Frame (Zero layout shift between photos, videos & wedding placeholders) */}
-        <div className="relative aspect-[4/4.2] w-full overflow-hidden bg-[#F3E2D8]">
+        <div className="relative aspect-[4/4.2] w-full overflow-hidden bg-[#DCEEFB]">
           {product.isPlaceholder || !activeMedia ? (
             <WeddingPlaceholderArtwork product={product} />
           ) : activeMedia.type === 'image' ? (
@@ -110,7 +110,7 @@ export function ProductCard({
           <div className="translate-z-28 pointer-events-none absolute inset-x-3.5 top-3.5 z-10 flex items-start justify-between gap-2">
             <div className="flex flex-wrap items-center gap-1.5">
               {product.badge && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-[#2C1810]/86 px-3 py-1 text-[11px] font-semibold text-[#FAF5EE] shadow-md backdrop-blur-md">
+                <span className="inline-flex items-center gap-1 rounded-full bg-[#2C1810]/86 px-3 py-1 text-[11px] font-semibold text-[#FFFFFF] shadow-md backdrop-blur-md">
                   <Sparkles className="h-3 w-3 text-[#E6C587]" />
                   {product.badge}
                 </span>
@@ -159,7 +159,7 @@ export function ProductCard({
               className={`pointer-events-auto flex h-9 w-9 cursor-pointer items-center justify-center rounded-full shadow-md backdrop-blur-md transition-all duration-200 hover:scale-110 ${
                 isFavorite
                   ? 'bg-[#A83B57] text-white'
-                  : 'bg-[#FFFDF9]/90 text-[#4A2B1F] hover:text-[#A83B57]'
+                  : 'bg-[#FFFFFF]/92 text-[#4A2B1F] hover:text-[#A83B57]'
               }`}
             >
               <Heart
@@ -217,7 +217,7 @@ export function ProductCard({
             {product.flavors.slice(0, 3).map((flavor) => (
               <span
                 key={flavor}
-                className="rounded-full bg-[#FAF5EE] px-2.5 py-0.5 text-[11px] font-medium text-[#5B392B] ring-1 ring-[#C89B54]/25"
+                className="rounded-full bg-[#DCEEFB]/70 px-2.5 py-0.5 text-[11px] font-medium text-[#4A2B1F] ring-1 ring-[#C6E2F7]"
               >
                 {flavor}
               </span>
@@ -247,7 +247,7 @@ export function ProductCard({
                   className={`inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-full px-4 py-2.5 text-xs font-semibold shadow-sm transition-all duration-200 hover:-translate-y-0.5 ${
                     justAdded
                       ? 'bg-[#2E7D4F] text-white'
-                      : 'bg-[#2C1810] text-[#FAF5EE] hover:bg-[#43251A]'
+                      : 'bg-[#2C1810] text-[#FFFFFF] hover:bg-[#43251A]'
                   }`}
                 >
                   {justAdded ? (

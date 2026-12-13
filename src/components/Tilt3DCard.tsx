@@ -141,7 +141,7 @@ export function Tilt3DCard({
             className="pointer-events-none absolute inset-0 rounded-[inherit] transition-opacity duration-300"
             style={{
               opacity: glarePos.opacity * 0.6,
-              background: `radial-gradient(circle at ${glarePos.x}% ${glarePos.y}%, rgba(255, 252, 244, 0.6), rgba(200, 155, 84, 0.18) 34%, transparent 68%)`,
+              background: `radial-gradient(circle at ${glarePos.x}% ${glarePos.y}%, rgba(255, 255, 255, 0.65), rgba(200, 155, 84, 0.16) 34%, transparent 68%)`,
             }}
           />
           <div

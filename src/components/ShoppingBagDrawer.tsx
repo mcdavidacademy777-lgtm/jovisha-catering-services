@@ -103,19 +103,19 @@ export function ShoppingBagDrawer() {
     >
       <aside
         onClick={(e) => e.stopPropagation()}
-        className="animate-fade-up flex h-full w-full max-w-xl flex-col border-l border-[#C89B54]/35 bg-[#FAF5EE] shadow-2xl"
+        className="animate-fade-up flex h-full w-full max-w-xl flex-col border-l border-[#C6E2F7] bg-[#DCEEFB] shadow-2xl"
       >
         {/* Header */}
-        <div className="flex items-center justify-between border-b border-[#C89B54]/25 bg-gradient-to-r from-[#2C1810] via-[#3A2117] to-[#2C1810] px-6 py-4 text-[#FAF5EE]">
+        <div className="flex items-center justify-between border-b border-[#C6E2F7] bg-gradient-to-r from-[#2C1810] via-[#3A2117] to-[#2C1810] px-6 py-4 text-[#FFFFFF]">
           <div className="flex items-center gap-3">
             <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#E6C587]/16 text-[#E6C587] ring-1 ring-[#E6C587]/35">
               <ShoppingBag className="h-5 w-5" />
             </div>
             <div>
-              <h2 className="font-display text-2xl font-bold leading-tight text-[#FAF5EE]">
+              <h2 className="font-display text-2xl font-bold leading-tight text-[#FFFFFF]">
                 Bakery Bag &amp; WhatsApp Checkout
               </h2>
-              <p className="text-[11px] text-[#EED0C2]/80">
+              <p className="text-[11px] text-[#DCEEFB]/80">
                 Adenta, Accra · Direct WhatsApp Dispatch (+233 24 652 1157)
               </p>
             </div>
@@ -125,21 +125,21 @@ export function ShoppingBagDrawer() {
             type="button"
             onClick={() => setIsBagOpen(false)}
             aria-label="Close shopping bag"
-            className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-[#FAF5EE]/10 text-[#FAF5EE] transition-colors hover:bg-[#A83B57]"
+            className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-[#DCEEFB]/10 text-[#FFFFFF] transition-colors hover:bg-[#A83B57]"
           >
             <X className="h-5 w-5" />
           </button>
         </div>
 
         {/* Drawer Navigation Tabs */}
-        <div className="grid grid-cols-2 gap-2 border-b border-[#C89B54]/25 bg-[#FFFDF9] px-6 py-2.5">
+        <div className="grid grid-cols-2 gap-2 border-b border-[#C6E2F7] bg-[#FFFFFF] px-6 py-2.5">
           <button
             type="button"
             onClick={() => setActiveTab('bag')}
             className={`cursor-pointer rounded-full py-2 text-xs font-semibold transition-all ${
               activeTab === 'bag'
-                ? 'bg-[#2C1810] text-[#FAF5EE] shadow-sm'
-                : 'text-[#624336] hover:bg-[#FAF5EE] hover:text-[#2C1810]'
+                ? 'bg-[#2C1810] text-[#FFFFFF] shadow-sm'
+                : 'text-[#624336] hover:bg-[#DCEEFB] hover:text-[#2C1810]'
             }`}
           >
             Active Bag &amp; Checkout ({totalItemsCount})
@@ -149,8 +149,8 @@ export function ShoppingBagDrawer() {
             onClick={() => setActiveTab('drafts')}
             className={`inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-full py-2 text-xs font-semibold transition-all ${
               activeTab === 'drafts'
-                ? 'bg-[#2C1810] text-[#FAF5EE] shadow-sm'
-                : 'text-[#624336] hover:bg-[#FAF5EE] hover:text-[#2C1810]'
+                ? 'bg-[#2C1810] text-[#FFFFFF] shadow-sm'
+                : 'text-[#624336] hover:bg-[#DCEEFB] hover:text-[#2C1810]'
             }`}
           >
             <FileClock className="h-3.5 w-3.5" />
@@ -163,7 +163,7 @@ export function ShoppingBagDrawer() {
           {activeTab === 'bag' ? (
             <>
               {bag.length === 0 ? (
-                <div className="rounded-3xl border border-dashed border-[#C89B54]/50 bg-[#FFFDF9] px-6 py-12 text-center shadow-xs">
+                <div className="rounded-3xl border border-dashed border-[#C6E2F7] bg-[#FFFFFF] px-6 py-12 text-center shadow-xs">
                   <ShoppingBag className="mx-auto h-10 w-10 text-[#C89B54]" />
                   <h3 className="mt-3 font-display text-2xl font-bold text-[#2C1810]">
                     Your bakery bag is empty
@@ -175,7 +175,7 @@ export function ShoppingBagDrawer() {
                   <button
                     type="button"
                     onClick={() => setIsBagOpen(false)}
-                    className="mt-5 cursor-pointer rounded-full bg-[#2C1810] px-5 py-2.5 text-xs font-semibold text-[#FAF5EE]"
+                    className="mt-5 cursor-pointer rounded-full bg-[#2C1810] px-5 py-2.5 text-xs font-semibold text-[#FFFFFF]"
                   >
                     Explore Menu
                   </button>
@@ -202,10 +202,10 @@ export function ShoppingBagDrawer() {
                         <Tilt3DCard
                           maxTilt={4}
                           scale={1.008}
-                          className="rounded-2xl border border-[#C89B54]/30 bg-[#FFFDF9] p-3.5 shadow-patisserie"
+                          className="rounded-2xl border border-[#C6E2F7] bg-[#FFFFFF] p-3.5 shadow-patisserie"
                         >
                           <div className="flex gap-3.5">
-                            <div className="relative h-18 w-18 shrink-0 overflow-hidden rounded-xl bg-[#F3E2D8] ring-1 ring-[#C89B54]/25">
+                            <div className="relative h-18 w-18 shrink-0 overflow-hidden rounded-xl bg-[#DCEEFB] ring-1 ring-[#C6E2F7]">
                               {item.thumbnailSrc &&
                               item.thumbnailType === 'image' ? (
                                 <img
@@ -260,7 +260,7 @@ export function ShoppingBagDrawer() {
                                     {item.customSpecs.map((spec) => (
                                       <span
                                         key={spec}
-                                        className="rounded-md bg-[#FAF5EE] px-2 py-0.5 text-[10px] font-medium text-[#5C3D30] ring-1 ring-[#C89B54]/25"
+                                        className="rounded-md bg-[#DCEEFB] px-2 py-0.5 text-[10px] font-medium text-[#5C3D30] ring-1 ring-[#C6E2F7]"
                                       >
                                         {spec}
                                       </span>
@@ -269,7 +269,7 @@ export function ShoppingBagDrawer() {
                                 )}
 
                               <div className="mt-2.5 flex items-center justify-between">
-                                <div className="inline-flex items-center rounded-full border border-[#C89B54]/35 bg-[#FAF5EE] p-0.5">
+                                <div className="inline-flex items-center rounded-full border border-[#C6E2F7] bg-[#DCEEFB] p-0.5">
                                   <button
                                     type="button"
                                     onClick={() =>
@@ -319,7 +319,7 @@ export function ShoppingBagDrawer() {
                               }
                               aria-label={`Inscription or custom note for ${item.productName}`}
                               placeholder="Edit cake inscription, topper text, or flavor note..."
-                              className="w-full rounded-xl border border-[#C89B54]/25 bg-[#FAF5EE]/75 px-3 py-1.5 text-xs text-[#2C1810] placeholder:text-[#96796C] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                              className="w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/75 px-3 py-1.5 text-xs text-[#2C1810] placeholder:text-[#96796C] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                             />
                           </div>
                         </Tilt3DCard>
@@ -330,7 +330,7 @@ export function ShoppingBagDrawer() {
               )}
 
               {/* Checkout & Fulfillment Details (Auto-persisted in localStorage) */}
-              <div className="mt-6 rounded-3xl border border-[#C89B54]/30 bg-[#FFFDF9] p-4 shadow-xs">
+              <div className="mt-6 rounded-3xl border border-[#C6E2F7] bg-[#FFFFFF] p-4 shadow-xs">
                 <div className="flex items-center justify-between">
                   <p className="text-xs font-semibold uppercase tracking-wider text-[#966B2B]">
                     Pickup, Delivery &amp; Event Details
@@ -357,7 +357,7 @@ export function ShoppingBagDrawer() {
                     className={`inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-xl border py-2.5 text-xs font-semibold transition-all ${
                       activeOrderDraft.fulfillment === 'delivery'
                         ? 'border-[#A83B57] bg-[#F7E0E6]/60 text-[#A83B57]'
-                        : 'border-[#C89B54]/30 bg-[#FAF5EE]/50 text-[#5C3D30]'
+                        : 'border-[#C6E2F7] bg-[#DCEEFB]/50 text-[#5C3D30]'
                     }`}
                   >
                     <Truck className="h-3.5 w-3.5" />
@@ -374,7 +374,7 @@ export function ShoppingBagDrawer() {
                     className={`inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-xl border py-2.5 text-xs font-semibold transition-all ${
                       activeOrderDraft.fulfillment === 'pickup'
                         ? 'border-[#A83B57] bg-[#F7E0E6]/60 text-[#A83B57]'
-                        : 'border-[#C89B54]/30 bg-[#FAF5EE]/50 text-[#5C3D30]'
+                        : 'border-[#C6E2F7] bg-[#DCEEFB]/50 text-[#5C3D30]'
                     }`}
                   >
                     <Store className="h-3.5 w-3.5" />
@@ -390,7 +390,7 @@ export function ShoppingBagDrawer() {
                       updateActiveOrderDraft({ customerName: e.target.value })
                     }
                     placeholder="Your Full Name"
-                    className="rounded-xl border border-[#C89B54]/30 bg-[#FAF5EE]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                   <input
                     type="tel"
@@ -399,7 +399,7 @@ export function ShoppingBagDrawer() {
                       updateActiveOrderDraft({ phone: e.target.value })
                     }
                     placeholder="Phone / MoMo Number"
-                    className="rounded-xl border border-[#C89B54]/30 bg-[#FAF5EE]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                   <input
                     type="date"
@@ -408,7 +408,7 @@ export function ShoppingBagDrawer() {
                       updateActiveOrderDraft({ eventDate: e.target.value })
                     }
                     aria-label="Requested delivery or pickup date"
-                    className="rounded-xl border border-[#C89B54]/30 bg-[#FAF5EE]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                   <input
                     type="time"
@@ -417,7 +417,7 @@ export function ShoppingBagDrawer() {
                       updateActiveOrderDraft({ preferredTime: e.target.value })
                     }
                     aria-label="Preferred time"
-                    className="rounded-xl border border-[#C89B54]/30 bg-[#FAF5EE]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                 </div>
 
@@ -431,7 +431,7 @@ export function ShoppingBagDrawer() {
                         })
                       }
                       aria-label="Delivery zone in Accra"
-                      className="w-full rounded-xl border border-[#C89B54]/30 bg-[#FAF5EE]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                      className="w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                     >
                       {DELIVERY_ZONES.filter(
                         (z) => z.id !== 'pickup-adenta'
@@ -451,7 +451,7 @@ export function ShoppingBagDrawer() {
                         })
                       }
                       placeholder="GhanaPost GPS / Landmark / Street in Accra"
-                      className="w-full rounded-xl border border-[#C89B54]/30 bg-[#FAF5EE]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                      className="w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                     />
                   </div>
                 )}
@@ -468,7 +468,7 @@ export function ShoppingBagDrawer() {
                       })
                     }
                     placeholder="Promo code or event tag (e.g. Referral / Nyra's 5th Birthday)"
-                    className="w-full rounded-xl border border-[#C89B54]/30 bg-[#FAF5EE]/60 py-2 pl-8 pr-3 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/60 py-2 pl-8 pr-3 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                 </div>
 
@@ -479,23 +479,23 @@ export function ShoppingBagDrawer() {
                     updateActiveOrderDraft({ notes: e.target.value })
                   }
                   placeholder="Optional delivery instructions, gate code, or surprise notes..."
-                  className="mt-2.5 w-full rounded-xl border border-[#C89B54]/30 bg-[#FAF5EE]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                  className="mt-2.5 w-full rounded-xl border border-[#C6E2F7] bg-[#DCEEFB]/60 px-3 py-2 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                 />
 
                 {/* Optional Draft Naming + Save Snapshot */}
-                <div className="mt-3 flex items-center gap-2 border-t border-[#C89B54]/20 pt-3">
+                <div className="mt-3 flex items-center gap-2 border-t border-[#C6E2F7] pt-3">
                   <input
                     type="text"
                     value={draftLabelInput}
                     onChange={(e) => setDraftLabelInput(e.target.value)}
                     placeholder="Name this draft (optional)..."
-                    className="flex-1 rounded-full border border-[#C89B54]/30 bg-[#FAF5EE]/70 px-3 py-1.5 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
+                    className="flex-1 rounded-full border border-[#C6E2F7] bg-[#DCEEFB]/70 px-3 py-1.5 text-xs text-[#2C1810] focus:border-[#A83B57] focus:bg-white focus:outline-none"
                   />
                   <button
                     type="button"
                     onClick={handleSaveDraft}
                     disabled={bag.length === 0}
-                    className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#C89B54]/45 bg-[#FAF5EE] px-3.5 py-1.5 text-xs font-semibold text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FAF5EE] disabled:cursor-not-allowed disabled:opacity-45"
+                    className="inline-flex cursor-pointer items-center gap-1 rounded-full border border-[#C6E2F7] bg-[#DCEEFB] px-3.5 py-1.5 text-xs font-semibold text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FFFFFF] disabled:cursor-not-allowed disabled:opacity-45"
                   >
                     <BookmarkPlus className="h-3.5 w-3.5 text-[#C89B54]" />
                     <span>Save Draft</span>
@@ -505,7 +505,7 @@ export function ShoppingBagDrawer() {
 
               {/* Collapsible Live WhatsApp Receipt Preview */}
               {bag.length > 0 && (
-                <div className="mt-4 rounded-2xl border border-[#C89B54]/28 bg-[#FFFDF9] p-3.5">
+                <div className="mt-4 rounded-2xl border border-[#C6E2F7] bg-[#FFFFFF] p-3.5">
                   <div className="flex items-center justify-between">
                     <button
                       type="button"
@@ -539,7 +539,7 @@ export function ShoppingBagDrawer() {
                   </div>
 
                   {showReceiptPreview && (
-                    <pre className="mt-3 max-h-52 overflow-y-auto whitespace-pre-wrap rounded-xl bg-[#2C1810] p-3 font-mono text-[11px] leading-relaxed text-[#FAF5EE]">
+                    <pre className="mt-3 max-h-52 overflow-y-auto whitespace-pre-wrap rounded-xl bg-[#2C1810] p-3 font-mono text-[11px] leading-relaxed text-[#FFFFFF]">
                       {formattedOrderText}
                     </pre>
                   )}
@@ -555,7 +555,7 @@ export function ShoppingBagDrawer() {
               </p>
 
               {savedOrderDrafts.length === 0 ? (
-                <div className="rounded-3xl border border-dashed border-[#C89B54]/45 bg-[#FFFDF9] p-10 text-center text-xs text-[#6B4A3D]">
+                <div className="rounded-3xl border border-dashed border-[#C6E2F7] bg-[#FFFFFF] p-10 text-center text-xs text-[#6B4A3D]">
                   No saved order drafts yet. Build your bag and click{' '}
                   <strong>Save Draft</strong> to store a reusable snapshot.
                 </div>
@@ -575,7 +575,7 @@ export function ShoppingBagDrawer() {
                       key={draft.id}
                       maxTilt={4}
                       scale={1.008}
-                      className="rounded-2xl border border-[#C89B54]/30 bg-[#FFFDF9] p-4 shadow-xs"
+                      className="rounded-2xl border border-[#C6E2F7] bg-[#FFFFFF] p-4 shadow-xs"
                     >
                       <div className="flex items-start justify-between gap-2">
                         <div>
@@ -617,7 +617,7 @@ export function ShoppingBagDrawer() {
                           loadSavedOrderDraft(draft.id);
                           setActiveTab('bag');
                         }}
-                        className="mt-3 w-full cursor-pointer rounded-full bg-[#2C1810] py-2 text-xs font-semibold text-[#FAF5EE] hover:bg-[#43251A]"
+                        className="mt-3 w-full cursor-pointer rounded-full bg-[#2C1810] py-2 text-xs font-semibold text-[#FFFFFF] hover:bg-[#43251A]"
                       >
                         Restore Draft to Active Bag
                       </button>
@@ -630,7 +630,7 @@ export function ShoppingBagDrawer() {
         </div>
 
         {/* Sticky Checkout Footer */}
-        <div className="border-t border-[#C89B54]/25 bg-[#FFFDF9] px-6 py-4">
+        <div className="border-t border-[#C6E2F7] bg-[#FFFFFF] px-6 py-4">
           <div className="space-y-1 text-xs text-[#624336]">
             <div className="flex justify-between">
               <span>Items Subtotal ({totalItemsCount})</span>
@@ -648,7 +648,7 @@ export function ShoppingBagDrawer() {
                 {deliveryFee === 0 ? 'FREE' : formatGhs(deliveryFee)}
               </span>
             </div>
-            <div className="flex justify-between border-t border-[#C89B54]/20 pt-2 text-base font-bold text-[#2C1810]">
+            <div className="flex justify-between border-t border-[#C6E2F7] pt-2 text-base font-bold text-[#2C1810]">
               <span>Estimated Total</span>
               <span className="text-[#A83B57]">{formatGhs(totalGhs)}</span>
             </div>

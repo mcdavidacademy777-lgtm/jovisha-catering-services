@@ -65,15 +65,15 @@ export function CraftHeritageSection({
   return (
     <section
       id="our-craft"
-      className="relative overflow-hidden border-t border-[#C89B54]/20 bg-gradient-to-b from-[#FAF5EE] via-[#F7EFE6] to-[#FAF5EE] py-16 sm:py-22"
+      className="relative overflow-hidden border-t border-[#C6E2F7] bg-gradient-to-b from-[#DCEEFB] via-[#EDF6FD] to-[#DCEEFB] py-16 sm:py-22"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-28 top-16 h-80 w-80 rounded-full bg-[#EED0C2]/45 blur-3xl"
+        className="pointer-events-none absolute -right-28 top-16 h-80 w-80 rounded-full bg-[#FFFFFF]/70 blur-3xl"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-24 bottom-12 h-72 w-72 rounded-full bg-[#C89B54]/14 blur-3xl"
+        className="pointer-events-none absolute -left-24 bottom-12 h-72 w-72 rounded-full bg-[#C6E2F7]/65 blur-3xl"
       />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -111,7 +111,7 @@ export function CraftHeritageSection({
 
             {/* 3 Craft Trust Badges */}
             <div className="mt-7 grid grid-cols-1 gap-3 sm:grid-cols-3">
-              <div className="rounded-2xl border border-[#C89B54]/30 bg-[#FFFDF9]/90 p-3.5 shadow-xs">
+              <div className="rounded-2xl border border-[#C6E2F7] bg-[#FFFFFF]/95 p-3.5 shadow-xs">
                 <Award className="h-5 w-5 text-[#C89B54]" />
                 <p className="mt-2 text-xs font-bold text-[#2C1810]">
                   Small-Batch Scratch Baking
@@ -122,7 +122,7 @@ export function CraftHeritageSection({
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-[#C89B54]/30 bg-[#FFFDF9]/90 p-3.5 shadow-xs">
+              <div className="rounded-2xl border border-[#C6E2F7] bg-[#FFFFFF]/95 p-3.5 shadow-xs">
                 <ShieldCheck className="h-5 w-5 text-[#A83B57]" />
                 <p className="mt-2 text-xs font-bold text-[#2C1810]">
                   Climate-Ready Frosting
@@ -133,7 +133,7 @@ export function CraftHeritageSection({
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-[#C89B54]/30 bg-[#FFFDF9]/90 p-3.5 shadow-xs">
+              <div className="rounded-2xl border border-[#C6E2F7] bg-[#FFFFFF]/95 p-3.5 shadow-xs">
                 <HeartHandshake className="h-5 w-5 text-[#966B2B]" />
                 <p className="mt-2 text-xs font-bold text-[#2C1810]">
                   Personal WhatsApp Care
@@ -153,9 +153,9 @@ export function CraftHeritageSection({
                 <Tilt3DCard
                   maxTilt={6}
                   scale={1.015}
-                  className="overflow-hidden rounded-[1.6rem] border border-[#C89B54]/35 bg-[#FFFDF9] p-2 shadow-patisserie"
+                  className="overflow-hidden rounded-[1.6rem] border border-[#C6E2F7] bg-[#FFFFFF] p-2 shadow-patisserie"
                 >
-                  <div className="aspect-[4/4.3] overflow-hidden rounded-2xl bg-[#F3E2D8]">
+                  <div className="aspect-[4/4.3] overflow-hidden rounded-2xl bg-[#DCEEFB]">
                     <img
                       src="/assets/cakes/happy-birthday-gold-topper-cake.jpeg"
                       alt="Handcrafted milestone celebration cake by Jovisha"
@@ -171,9 +171,9 @@ export function CraftHeritageSection({
                 <Tilt3DCard
                   maxTilt={6}
                   scale={1.015}
-                  className="mt-6 overflow-hidden rounded-[1.6rem] border border-[#C89B54]/35 bg-[#FFFDF9] p-2 shadow-patisserie"
+                  className="mt-6 overflow-hidden rounded-[1.6rem] border border-[#C6E2F7] bg-[#FFFFFF] p-2 shadow-patisserie"
                 >
-                  <div className="aspect-[4/4.3] overflow-hidden rounded-2xl bg-[#F3E2D8]">
+                  <div className="aspect-[4/4.3] overflow-hidden rounded-2xl bg-[#DCEEFB]">
                     <img
                       src="/assets/pastries/golden-meat-pies-tray.jpeg"
                       alt="Oven-fresh golden Ghanaian meat pies on baking tray"
@@ -189,9 +189,9 @@ export function CraftHeritageSection({
                 <Tilt3DCard
                   maxTilt={6}
                   scale={1.015}
-                  className="-mt-4 overflow-hidden rounded-[1.6rem] border border-[#C89B54]/35 bg-[#FFFDF9] p-2 shadow-patisserie"
+                  className="-mt-4 overflow-hidden rounded-[1.6rem] border border-[#C6E2F7] bg-[#FFFFFF] p-2 shadow-patisserie"
                 >
-                  <div className="aspect-[4/3.6] overflow-hidden rounded-2xl bg-[#F3E2D8]">
+                  <div className="aspect-[4/3.6] overflow-hidden rounded-2xl bg-[#DCEEFB]">
                     <img
                       src="/assets/cakes/assorted-loaf-cakes-tray.jpeg"
                       alt="Assorted red velvet, chocolate, and marble bakery loaf cakes"
@@ -207,9 +207,9 @@ export function CraftHeritageSection({
                 <Tilt3DCard
                   maxTilt={6}
                   scale={1.015}
-                  className="overflow-hidden rounded-[1.6rem] border border-[#C89B54]/35 bg-[#FFFDF9] p-2 shadow-patisserie"
+                  className="overflow-hidden rounded-[1.6rem] border border-[#C6E2F7] bg-[#FFFFFF] p-2 shadow-patisserie"
                 >
-                  <div className="aspect-[4/3.6] overflow-hidden rounded-2xl bg-[#F3E2D8]">
+                  <div className="aspect-[4/3.6] overflow-hidden rounded-2xl bg-[#DCEEFB]">
                     <img
                       src="/assets/desserts/vanilla-fruit-cake-parfait-cup.jpeg"
                       alt="Chilled vanilla sponge and red grape parfait dessert cup"
@@ -225,7 +225,7 @@ export function CraftHeritageSection({
 
               {/* Centered Crest Emblem Medallion */}
               <div className="pointer-events-none absolute left-1/2 top-1/2 hidden -translate-x-1/2 -translate-y-1/2 sm:block">
-                <div className="flex h-24 w-24 items-center justify-center rounded-full border-4 border-[#FAF5EE] bg-[#EED0C2] shadow-gold-glow ring-2 ring-[#C89B54]/60">
+                <div className="flex h-24 w-24 items-center justify-center rounded-full border-4 border-[#FFFFFF] bg-[#FFFFFF] shadow-gold-glow ring-2 ring-[#C89B54]/75">
                   <img
                     src={BRAND_INFO.logoSrc}
                     alt="Jovisha Catering Services pinkish-gold crest logo"
@@ -261,13 +261,13 @@ export function CraftHeritageSection({
                 key={specialty.title}
                 type="button"
                 onClick={() => onJumpToCategory(specialty.category)}
-                className="group flex cursor-pointer flex-col rounded-3xl border border-[#C89B54]/28 bg-[#FFFDF9] p-4 text-left shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-[#A83B57]/55 hover:shadow-patisserie"
+                className="group flex cursor-pointer flex-col rounded-3xl border border-[#C6E2F7] bg-[#FFFFFF] p-4 text-left shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-[#A83B57]/55 hover:shadow-patisserie"
               >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#F3E2D8] text-[#A83B57]">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#DCEEFB] text-[#A83B57]">
                     <Cake className="h-4 w-4" />
                   </span>
-                  <span className="rounded-full bg-[#FAF5EE] px-2.5 py-0.5 text-[10px] font-semibold text-[#966B2B] ring-1 ring-[#C89B54]/25">
+                  <span className="rounded-full bg-[#DCEEFB]/75 px-2.5 py-0.5 text-[10px] font-semibold text-[#966B2B] ring-1 ring-[#C6E2F7]">
                     {specialty.tag}
                   </span>
                 </div>

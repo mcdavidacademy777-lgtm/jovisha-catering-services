@@ -147,20 +147,20 @@ export function ProductDetailModal({
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="animate-fade-up relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-[2rem] border border-[#C89B54]/45 bg-[#FAF5EE] shadow-2xl"
+        className="animate-fade-up relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-[2rem] border border-[#C6E2F7] bg-[#DCEEFB] shadow-2xl"
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Close product details"
-          className="absolute right-4 top-4 z-20 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-[#FFFDF9]/92 text-[#2C1810] shadow-md transition-colors hover:bg-[#2C1810] hover:text-[#FAF5EE]"
+          className="absolute right-4 top-4 z-20 flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-[#FFFFFF]/95 text-[#2C1810] shadow-md transition-colors hover:bg-[#2C1810] hover:text-[#FFFFFF]"
         >
           <X className="h-5 w-5" />
         </button>
 
         <div className="grid grid-cols-1 md:grid-cols-12">
           {/* Left Media Column */}
-          <div className="flex flex-col bg-[#F3E2D8]/65 p-5 md:col-span-6">
+          <div className="flex flex-col bg-[#EDF6FD] p-5 md:col-span-6">
             <div className="relative aspect-[4/4.3] w-full overflow-hidden rounded-3xl bg-[#2C1810]/10 shadow-patisserie">
               {product.isPlaceholder || !activeMedia ? (
                 <WeddingPlaceholderArtwork product={product} />
@@ -185,7 +185,7 @@ export function ProductDetailModal({
 
               {/* Media Type Pill */}
               {activeMedia && (
-                <span className="pointer-events-none absolute left-3.5 top-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#2C1810]/85 px-3 py-1 text-[11px] font-semibold text-[#FAF5EE] backdrop-blur-md">
+                <span className="pointer-events-none absolute left-3.5 top-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#2C1810]/85 px-3 py-1 text-[11px] font-semibold text-[#FFFFFF] backdrop-blur-md">
                   {activeMedia.type === 'video' ? (
                     <>
                       <Film className="h-3.5 w-3.5 text-[#E6C587]" />
@@ -213,7 +213,7 @@ export function ProductDetailModal({
                       )
                     }
                     aria-label="Previous media"
-                    className="absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#FFFDF9]/90 text-[#2C1810] shadow-md transition-colors hover:bg-[#2C1810] hover:text-[#FAF5EE]"
+                    className="absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#FFFFFF]/95 text-[#2C1810] shadow-md transition-colors hover:bg-[#2C1810] hover:text-[#FFFFFF]"
                   >
                     <ChevronLeft className="h-4 w-4" />
                   </button>
@@ -225,7 +225,7 @@ export function ProductDetailModal({
                       )
                     }
                     aria-label="Next media"
-                    className="absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#FFFDF9]/90 text-[#2C1810] shadow-md transition-colors hover:bg-[#2C1810] hover:text-[#FAF5EE]"
+                    className="absolute right-3 top-1/2 flex h-9 w-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full bg-[#FFFFFF]/95 text-[#2C1810] shadow-md transition-colors hover:bg-[#2C1810] hover:text-[#FFFFFF]"
                   >
                     <ChevronRight className="h-4 w-4" />
                   </button>
@@ -252,8 +252,8 @@ export function ProductDetailModal({
                       onClick={() => setSelectedMediaIndex(idx)}
                       className={`group flex cursor-pointer items-center gap-2 rounded-2xl border p-1.5 pr-3 text-xs font-semibold transition-all ${
                         selected
-                          ? 'border-[#A83B57] bg-[#2C1810] text-[#FAF5EE] shadow-md'
-                          : 'border-[#C89B54]/35 bg-[#FFFDF9] text-[#4A2B1F] hover:border-[#A83B57]'
+                          ? 'border-[#A83B57] bg-[#2C1810] text-[#FFFFFF] shadow-md'
+                          : 'border-[#C6E2F7] bg-[#FFFFFF] text-[#4A2B1F] hover:border-[#A83B57]'
                       }`}
                     >
                       <div className="relative h-10 w-10 overflow-hidden rounded-xl bg-[#180C08]">
@@ -291,7 +291,7 @@ export function ProductDetailModal({
           </div>
 
           {/* Right Configuration Column */}
-          <div className="flex flex-col p-6 sm:p-8 md:col-span-6">
+          <div className="flex flex-col bg-[#FFFFFF]/75 p-6 sm:p-8 md:col-span-6">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#966B2B]">
               <Sparkles className="h-3.5 w-3.5 text-[#A83B57]" />
               <span>{getCategoryLabel(product.category)}</span>
@@ -310,7 +310,7 @@ export function ProductDetailModal({
 
             {/* Lead Time & Flavors */}
             <div className="mt-4 flex flex-wrap items-center gap-1.5 text-xs text-[#6B4A3D]">
-              <span className="inline-flex items-center gap-1 rounded-full bg-[#FFFDF9] px-3 py-1 font-medium ring-1 ring-[#C89B54]/30">
+              <span className="inline-flex items-center gap-1 rounded-full bg-[#FFFFFF] px-3 py-1 font-medium ring-1 ring-[#C6E2F7]">
                 <Clock className="h-3.5 w-3.5 text-[#A83B57]" />
                 {product.leadTime}
               </span>
@@ -345,8 +345,8 @@ export function ProductDetailModal({
                       onClick={() => setSelectedVariantId(variant.id)}
                       className={`flex w-full cursor-pointer items-center justify-between rounded-2xl border px-4 py-3 text-left transition-all ${
                         isSelected
-                          ? 'border-[#A83B57] bg-[#FFFDF9] shadow-sm ring-1 ring-[#A83B57]/30'
-                          : 'border-[#C89B54]/30 bg-[#FFFDF9]/70 hover:border-[#C89B54]'
+                          ? 'border-[#A83B57] bg-[#FFFFFF] shadow-sm ring-1 ring-[#A83B57]/30'
+                          : 'border-[#C6E2F7] bg-[#FFFFFF]/80 hover:border-[#C89B54]'
                       }`}
                     >
                       <div className="flex items-center gap-2.5">
@@ -391,7 +391,7 @@ export function ProductDetailModal({
                 value={customNote}
                 onChange={(e) => setCustomNote(e.target.value)}
                 placeholder='e.g. "Happy Birthday Ama!", Red Velvet sponge, less sugar'
-                className="mt-1.5 w-full rounded-2xl border border-[#C89B54]/35 bg-[#FFFDF9] px-4 py-2.5 text-sm text-[#2C1810] placeholder:text-[#96796C] focus:border-[#A83B57] focus:outline-none"
+                className="mt-1.5 w-full rounded-2xl border border-[#C6E2F7] bg-[#FFFFFF] px-4 py-2.5 text-sm text-[#2C1810] placeholder:text-[#96796C] focus:border-[#A83B57] focus:outline-none"
               />
               {suggestionChips.length > 0 && (
                 <div className="mt-2 flex flex-wrap gap-1.5">
@@ -400,7 +400,7 @@ export function ProductDetailModal({
                       key={chip}
                       type="button"
                       onClick={() => appendSuggestion(chip)}
-                      className="cursor-pointer rounded-full border border-[#C89B54]/30 bg-[#FFFDF9] px-2.5 py-1 text-[11px] font-medium text-[#5C3D30] transition-colors hover:border-[#A83B57] hover:text-[#A83B57]"
+                      className="cursor-pointer rounded-full border border-[#C6E2F7] bg-[#FFFFFF] px-2.5 py-1 text-[11px] font-medium text-[#5C3D30] transition-colors hover:border-[#A83B57] hover:text-[#A83B57]"
                     >
                       + {chip}
                     </button>
@@ -411,11 +411,11 @@ export function ProductDetailModal({
 
             {/* Quantity & Instant Add-to-Bag Feedback */}
             <div className="mt-5 flex flex-wrap items-center gap-3 pt-1">
-              <div className="inline-flex items-center rounded-full border border-[#C89B54]/40 bg-[#FFFDF9] p-1">
+              <div className="inline-flex items-center rounded-full border border-[#C6E2F7] bg-[#FFFFFF] p-1">
                 <button
                   type="button"
                   onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                  className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full text-[#2C1810] hover:bg-[#FAF5EE]"
+                  className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full text-[#2C1810] hover:bg-[#DCEEFB]"
                   aria-label="Decrease quantity"
                 >
                   <Minus className="h-3.5 w-3.5" />
@@ -426,7 +426,7 @@ export function ProductDetailModal({
                 <button
                   type="button"
                   onClick={() => setQuantity((q) => q + 1)}
-                  className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full text-[#2C1810] hover:bg-[#FAF5EE]"
+                  className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full text-[#2C1810] hover:bg-[#DCEEFB]"
                   aria-label="Increase quantity"
                 >
                   <Plus className="h-3.5 w-3.5" />
@@ -439,7 +439,7 @@ export function ProductDetailModal({
                 className={`inline-flex flex-1 cursor-pointer items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold shadow-patisserie transition-all ${
                   justAdded
                     ? 'bg-[#2E7D4F] text-white'
-                    : 'bg-[#2C1810] text-[#FAF5EE] hover:bg-[#43251A]'
+                    : 'bg-[#2C1810] text-[#FFFFFF] hover:bg-[#43251A]'
                 }`}
               >
                 {justAdded ? (
