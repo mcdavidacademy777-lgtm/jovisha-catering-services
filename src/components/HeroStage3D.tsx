@@ -154,7 +154,7 @@ export function HeroStage3D({
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-[#C6E2F7] pb-16 pt-8 sm:pb-20 sm:pt-12 lg:pb-24"
+      className="relative overflow-hidden border-b border-[#C6E2F7] pb-16 pt-10 sm:pb-20 sm:pt-14 lg:pb-24 lg:pt-16"
     >
       {/* Decorative atmospheric blobs */}
       <div

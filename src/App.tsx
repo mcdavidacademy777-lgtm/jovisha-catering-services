@@ -1,5 +1,5 @@
 import { CheckCircle2, MessageCircle } from 'lucide-react';
-import { useCallback, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { CatalogSection } from './components/CatalogSection';
 import { CraftHeritageSection } from './components/CraftHeritageSection';
 import { CustomCateringStudio } from './components/CustomCateringStudio';
@@ -14,15 +14,52 @@ import { BRAND_INFO } from './data/catalog';
 import { StoreProvider, useStore } from './hooks/useStore';
 import type { Product, ProductCategory } from './types/store';
 
+const TRACKED_SECTIONS = [
+  'catalog',
+  'wedding-collection',
+  'kitchen-reels',
+  'custom-studio',
+  'our-craft',
+  'ordering-guide',
+] as const;
+
 function StorefrontContent() {
   const { toast, prefillCustomRequestFromProduct } = useStore();
   const [activeCategory, setActiveCategory] = useState<
     'all' | ProductCategory
   >('all');
+  const [activeSection, setActiveSection] = useState<string>('catalog');
   const [inspectedState, setInspectedState] = useState<{
     product: Product;
     preferredMedia?: 'image' | 'video';
   } | null>(null);
+
+  // Sync active navigation underline smoothly while scrolling
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY < 260) {
+        setActiveSection(
+          activeCategory === 'wedding-tiered' ? 'wedding-collection' : 'catalog'
+        );
+        return;
+      }
+
+      const scrollOffset = window.scrollY + 180;
+      let current = activeCategory === 'wedding-tiered' ? 'wedding-collection' : 'catalog';
+
+      for (const id of TRACKED_SECTIONS) {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= scrollOffset) {
+          current = id;
+        }
+      }
+
+      setActiveSection(current);
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, [activeCategory]);
 
   const smoothScrollTo = useCallback((sectionId: string) => {
     const prefersReduced =
@@ -31,10 +68,12 @@ function StorefrontContent() {
     const behavior: ScrollBehavior = prefersReduced ? 'auto' : 'smooth';
 
     if (sectionId === 'top') {
+      setActiveSection('catalog');
       window.scrollTo({ top: 0, behavior });
       return;
     }
 
+    setActiveSection(sectionId);
     const target = document.getElementById(sectionId);
     target?.scrollIntoView({ behavior, block: 'start' });
   }, []);
@@ -58,6 +97,9 @@ function StorefrontContent() {
     (category: ProductCategory) => {
       setActiveCategory(category);
       smoothScrollTo('catalog');
+      if (category === 'wedding-tiered') {
+        setActiveSection('wedding-collection');
+      }
     },
     [smoothScrollTo]
   );
@@ -65,8 +107,9 @@ function StorefrontContent() {
   return (
     <div className="bakery-mesh-bg min-h-screen text-[#2C1810]">
       <Navbar
+        activeSection={activeSection}
+        onSelectSection={smoothScrollTo}
         onJumpToCategory={handleJumpToCategory}
-        onScrollToSection={smoothScrollTo}
       />
 
       <main>
