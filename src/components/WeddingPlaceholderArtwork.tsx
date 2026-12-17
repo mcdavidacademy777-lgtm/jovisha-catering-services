@@ -1,4 +1,4 @@
-import { Camera, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import type { Product } from '../types/store';
 
 interface WeddingPlaceholderArtworkProps {
@@ -29,14 +29,10 @@ export function WeddingPlaceholderArtwork({
         className="pointer-events-none absolute -bottom-10 -left-10 h-32 w-32 rounded-full bg-[#A83B57]/12 blur-2xl"
       />
 
-      {/* Top slot tag */}
-      <div className="relative z-10 flex w-full items-center justify-between text-[11px] font-medium tracking-wide text-[#5B392B]">
-        <span className="inline-flex items-center gap-1 rounded-full bg-[#FFFFFF]/92 px-2.5 py-1 shadow-xs ring-1 ring-[#C6E2F7]">
-          <Camera className="h-3 w-3 text-[#A83B57]" />
-          Photo Slot {meta?.slotCode ?? 'WED'}
-        </span>
+      {/* Top tier indicator (clear of top-right favorite button) */}
+      <div className="relative z-10 flex w-full items-center justify-start gap-2 pr-11 text-[11px] font-medium tracking-wide text-[#5B392B]">
         <span className="rounded-full bg-[#2C1810]/88 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#FFFFFF]">
-          {tiers}-Tier
+          {tiers}-Tier Bespoke
         </span>
       </div>
 
@@ -175,16 +171,13 @@ export function WeddingPlaceholderArtwork({
         </p>
       </div>
 
-      {/* Bottom drop-in hint */}
+      {/* Subtle bottom bridal note */}
       {!compact && (
-        <div className="relative z-10 w-full rounded-xl bg-[#FFFFFF]/92 px-3 py-2 text-left ring-1 ring-[#C6E2F7]">
-          <div className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-[#966B2B]">
+        <div className="relative z-10 w-full rounded-xl bg-[#FFFFFF]/92 px-3 py-2 text-center ring-1 ring-[#C6E2F7]">
+          <div className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-wider text-[#966B2B]">
             <Sparkles className="h-3 w-3" />
-            Ready For Studio Photography
+            Bespoke Bridal Consultation
           </div>
-          <p className="mt-0.5 truncate font-mono text-[10px] text-[#5B392B]">
-            {meta?.recommendedAssetPath ?? 'public/assets/cakes/wedding-cake.jpeg'}
-          </p>
         </div>
       )}
     </div>

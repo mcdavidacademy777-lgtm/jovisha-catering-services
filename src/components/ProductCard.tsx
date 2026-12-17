@@ -78,16 +78,16 @@ export function ProductCard({
         onMouseLeave={handleCardMouseLeave}
         className="preserve-3d flex h-full flex-col overflow-hidden rounded-[1.75rem]"
       >
-        {/* Uniform Visual Frame (Zero layout shift between photos, videos & wedding placeholders) */}
+        {/* Uniform Visual Frame (Zero layout shift between photos, videos & fallback artwork) */}
         <div className="relative aspect-[4/4.2] w-full overflow-hidden bg-[#DCEEFB]">
-          {product.isPlaceholder || !activeMedia ? (
+          {!activeMedia ? (
             <WeddingPlaceholderArtwork product={product} />
           ) : activeMedia.type === 'image' ? (
             <img
               src={activeMedia.src}
               alt={product.name}
               loading="lazy"
-              className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-107"
+              className="h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-107"
             />
           ) : (
             <div className="relative h-full w-full bg-[#1C0F0A]">
@@ -259,7 +259,9 @@ export function ProductCard({
                     <>
                       <Plus className="h-3.5 w-3.5 text-[#E6C587]" />
                       <span>
-                        {product.isPlaceholder ? 'Reserve Tier' : 'Add to Bag'}
+                        {product.category === 'wedding-tiered'
+                          ? 'Reserve Tier'
+                          : 'Add to Bag'}
                       </span>
                     </>
                   )}

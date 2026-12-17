@@ -65,6 +65,36 @@ export const SCANNED_MEDIA_FILES: ScannedMediaAsset[] = [
     "sizeBytes": 39809
   },
   {
+    "id": "cakes-wedding-grand-4-tier",
+    "folder": "cakes",
+    "fileName": "wedding-grand-4-tier.jpeg",
+    "extension": ".jpeg",
+    "mediaType": "image",
+    "publicPath": "/assets/cakes/wedding-grand-4-tier.jpeg",
+    "src": "/assets/cakes/wedding-grand-4-tier.jpeg",
+    "sizeBytes": 589319
+  },
+  {
+    "id": "cakes-wedding-ivory-2-tier",
+    "folder": "cakes",
+    "fileName": "wedding-ivory-2-tier.jpeg",
+    "extension": ".jpeg",
+    "mediaType": "image",
+    "publicPath": "/assets/cakes/wedding-ivory-2-tier.jpeg",
+    "src": "/assets/cakes/wedding-ivory-2-tier.jpeg",
+    "sizeBytes": 500602
+  },
+  {
+    "id": "cakes-wedding-royal-3-tier",
+    "folder": "cakes",
+    "fileName": "wedding-royal-3-tier.jpeg",
+    "extension": ".jpeg",
+    "mediaType": "image",
+    "publicPath": "/assets/cakes/wedding-royal-3-tier.jpeg",
+    "src": "/assets/cakes/wedding-royal-3-tier.jpeg",
+    "sizeBytes": 602919
+  },
+  {
     "id": "desserts-chocolate-cream-cake-parfait-cup",
     "folder": "desserts",
     "fileName": "chocolate-cream-cake-parfait-cup.jpeg",
@@ -167,11 +197,11 @@ export const SCANNED_MEDIA_FILES: ScannedMediaAsset[] = [
 ];
 
 export const MEDIA_SCAN_SUMMARY = {
-  "totalFiles": 16,
-  "imageCount": 12,
+  "totalFiles": 19,
+  "imageCount": 15,
   "videoCount": 4,
   "folderCounts": {
-    "cakes": 6,
+    "cakes": 9,
     "desserts": 2,
     "pastries": 5,
     "videos": 2,

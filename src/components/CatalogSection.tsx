@@ -1,6 +1,5 @@
 import {
   ArrowUpDown,
-  Camera,
   Heart,
   RotateCcw,
   Search,
@@ -297,24 +296,16 @@ export function CatalogSection({
           <div className="mt-8 flex flex-col justify-between gap-4 rounded-3xl border border-[#C6E2F7] bg-gradient-to-r from-[#FFFFFF] via-[#EDF6FD] to-[#DCEEFB] p-5 shadow-xs sm:flex-row sm:items-center sm:p-6">
             <div className="flex items-start gap-3.5">
               <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#2C1810] text-[#E6C587]">
-                <Camera className="h-5 w-5" />
+                <Sparkles className="h-5 w-5" />
               </div>
               <div>
                 <h3 className="font-display text-2xl font-bold text-[#2C1810]">
-                  Wedding &amp; Tiered Cake Photo Slots Ready
+                  Bespoke Bridal &amp; Traditional Engagement Cakes
                 </h3>
                 <p className="mt-1 text-sm text-[#5C3D30]">
-                  These cards match our exact storefront aspect ratio and 3D
-                  tilt framing. Drop wedding photos into{' '}
-                  <code className="rounded bg-[#FFFFFF] px-1.5 py-0.5 font-mono text-xs text-[#A83B57]">
-                    public/assets/cakes/
-                  </code>{' '}
-                  (e.g.,{' '}
-                  <code className="rounded bg-[#FFFFFF] px-1.5 py-0.5 font-mono text-xs text-[#2C1810]">
-                    wedding-ivory-2-tier.jpeg
-                  </code>
-                  ) and run <code className="font-mono text-xs">npm run scan:media</code>{' '}
-                  to populate them with zero layout shift.
+                  Every multi-tier wedding cake is internally reinforced for
+                  Accra&apos;s climate, tailored to your ceremony colors and
+                  flavor pairings, and available with white-glove venue setup.
                 </p>
               </div>
             </div>
@@ -375,9 +366,9 @@ export function CatalogSection({
                   Wedding &amp; Tiered Cakes
                 </h3>
                 <p className="mt-1.5 max-w-2xl text-sm text-[#5C3D30]">
-                  Dedicated multi-tier collection with clean, photo-ready cards
-                  so your upcoming bridal photography plugs straight in without
-                  altering layout geometry.
+                  Handcrafted 2-tier, 3-tier, and 4-tier bridal and traditional
+                  engagement centerpieces — reserve a signature tier or customize
+                  flavors, colors, and reception staging in our Studio.
                 </p>
               </div>
               <button

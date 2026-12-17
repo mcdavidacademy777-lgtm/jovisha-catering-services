@@ -78,8 +78,8 @@ export const CATALOG_CATEGORIES: {
     label: 'Wedding & Tiered Cakes',
     shortLabel: 'Wedding & Tiered',
     description:
-      'Signature 2-tier, 3-tier, and 4-tier bridal & traditional engagement centerpieces — clean photo-ready slots prepared.',
-    accentNote: 'Photo-Ready Bridal Slots',
+      'Signature 2-tier, 3-tier, and 4-tier bridal & traditional engagement centerpieces handcrafted for Accra receptions.',
+    accentNote: 'Bridal & Engagement Showpieces',
   },
 ];
 
@@ -123,20 +123,18 @@ function buildCuratedProducts(): {
     return toMediaItem(asset, caption);
   };
 
-  // Automatically pick up any future wedding photos placed in public/assets/cakes/
-  const discoveredWeddingPhotos = SCANNED_MEDIA_FILES.filter(
-    (asset) =>
-      asset.folder === 'cakes' &&
-      asset.mediaType === 'image' &&
-      /(wedding|tier|bridal)/i.test(asset.fileName)
+  const wedding2TierMedia = claim(
+    'wedding-ivory-2-tier.jpeg',
+    '2-Tier Ivory Silk & Gold Leaf Bridal Cake on a champagne-gold stand'
   );
-
-  const claimWeddingSlot = (slotIndex: number, fallbackCaption: string) => {
-    const match = discoveredWeddingPhotos[slotIndex];
-    if (!match) return [];
-    mappedAssetIds.add(match.id);
-    return toMediaItem(match, fallbackCaption);
-  };
+  const wedding3TierMedia = claim(
+    'wedding-royal-3-tier.jpeg',
+    '3-Tier Royal Traditional & White Wedding Cake with Kente gold embossing and rose cascade'
+  );
+  const wedding4TierMedia = claim(
+    'wedding-grand-4-tier.jpeg',
+    '4-Tier Grand Champagne Cascade Centerpiece with handcrafted sugar blooms'
+  );
 
   const products: Product[] = [
     // --- CELEBRATION & BIRTHDAY CAKES ---
@@ -492,7 +490,7 @@ function buildCuratedProducts(): {
       ],
     },
 
-    // --- DEDICATED WEDDING & TIERED CAKES (PHOTO-READY PLACEHOLDER CARDS) ---
+    // --- DEDICATED WEDDING & TIERED CAKES ---
     {
       id: 'wedding-2-tier-ivory-gold',
       slug: '2-tier-ivory-gold-leaf-bridal-cake',
@@ -500,16 +498,16 @@ function buildCuratedProducts(): {
       subtitle: 'Intimate weddings, court ceremonies & bridal showers',
       category: 'wedding-tiered',
       description:
-        'Refined two-tier wedding cake cloaked in warm ivory Swiss meringue buttercream or satin fondant, accented with edible 24k gold leaf and delicate sugar florals. Photo slot pre-sized for seamless studio upload.',
+        'Refined two-tier wedding cake cloaked in warm ivory Swiss meringue buttercream or satin fondant, accented with hand-applied 24K gold leaf and crisp white garden roses.',
       priceGhs: 2400,
       unitLabel: 'Starting · 2-Tier (6" + 9")',
       leadTime: '2 – 3 weeks notice',
-      badge: 'Photo Slot Ready',
+      badge: wedding2TierMedia.length > 0 ? '2-Tier Bridal' : 'Wedding Tier',
       flavors: ['Spiced Ghanaian Fruit Cake', 'Red Velvet & Cream Cheese', 'Champagne Vanilla'],
       tags: ['2-Tier', 'Bridal', 'Gold Leaf', 'Custom Consultation'],
       featured: true,
       inStock: true,
-      isPlaceholder: discoveredWeddingPhotos[0] === undefined,
+      isPlaceholder: wedding2TierMedia.length === 0,
       placeholderMeta: {
         slotCode: 'WED-01',
         recommendedAssetPath: 'public/assets/cakes/wedding-ivory-2-tier.jpeg',
@@ -517,7 +515,7 @@ function buildCuratedProducts(): {
         servesRange: '50 – 70 guests',
         designStyle: 'Ivory Satin & 24K Gold Leaf',
       },
-      media: claimWeddingSlot(0, '2-Tier Ivory Silk & Gold Leaf Bridal Cake'),
+      media: wedding2TierMedia,
       variants: [
         { id: '2-tier-buttercream', label: '2-Tier Silk Buttercream (6" + 9")', serves: '50 – 70 guests', priceGhs: 2400 },
         { id: '2-tier-fondant-fruit', label: '2-Tier Satin Fondant + Fruit Tier', serves: '60 – 80 guests', priceGhs: 2950 },
@@ -530,16 +528,16 @@ function buildCuratedProducts(): {
       subtitle: 'Custom Kente-inspired gold accents or timeless floral cascade',
       category: 'wedding-tiered',
       description:
-        'Our signature three-tier wedding centerpiece engineered for Accra’s warm climate with reinforced internal doweling, rich multi-flavor tiers, and optional Adenta-to-venue white-glove delivery & setup.',
+        'Our signature three-tier wedding centerpiece engineered for Accra’s warm climate with reinforced internal doweling, Kente-inspired gold geometric embossing, pearl borders, and white-glove venue setup.',
       priceGhs: 4200,
       unitLabel: 'Starting · 3-Tier (6" + 9" + 12")',
       leadTime: '3 – 4 weeks notice',
-      badge: 'Photo Slot Ready',
+      badge: wedding3TierMedia.length > 0 ? '3-Tier Royal' : 'Wedding Tier',
       flavors: ['Traditional Fruit Cake', 'Chocolate Ganache', 'Madagascar Vanilla', 'Red Velvet'],
       tags: ['3-Tier', 'Traditional Engagement', 'White Wedding', 'Venue Setup'],
       featured: true,
       inStock: true,
-      isPlaceholder: discoveredWeddingPhotos[1] === undefined,
+      isPlaceholder: wedding3TierMedia.length === 0,
       placeholderMeta: {
         slotCode: 'WED-02',
         recommendedAssetPath: 'public/assets/cakes/wedding-royal-3-tier.jpeg',
@@ -547,7 +545,7 @@ function buildCuratedProducts(): {
         servesRange: '100 – 150 guests',
         designStyle: 'Royal Pearl, Floral & Gold Trim',
       },
-      media: claimWeddingSlot(1, '3-Tier Royal Traditional & White Wedding Cake'),
+      media: wedding3TierMedia,
       variants: [
         { id: '3-tier-classic', label: '3-Tier Classic Mix (6" + 9" + 12")', serves: '100 – 140 guests', priceGhs: 4200 },
         { id: '3-tier-luxury', label: '3-Tier Royal Fondant & Sugar Florals', serves: '120 – 160 guests', priceGhs: 5100 },
@@ -560,16 +558,16 @@ function buildCuratedProducts(): {
       subtitle: 'Bespoke luxury reception showpiece with full venue staging',
       category: 'wedding-tiered',
       description:
-        'Architectural four-tier ballroom centerpiece blending rich matured fruit cake and velvety sponge tiers, floating separator option, champagne pearl quilting, and on-site cake table styling by Jovisha.',
+        'Architectural four-tier ballroom centerpiece blending rich matured fruit cake and velvety sponge tiers, delicate piped lace filigree, sweeping handcrafted sugar blooms, and on-site cake table styling by Jovisha.',
       priceGhs: 6800,
       unitLabel: 'Starting · 4-Tier (6" + 8" + 10" + 14")',
       leadTime: '4 – 6 weeks notice',
-      badge: 'Photo Slot Ready',
+      badge: wedding4TierMedia.length > 0 ? '4-Tier Couture' : 'Wedding Tier',
       flavors: ['Aged Rum Fruit Cake', 'Velvet Cocoa', 'Almond Vanilla', 'Lemon Berry'],
       tags: ['4-Tier', 'Grand Reception', 'Luxury Floral', 'Full Setup'],
       featured: false,
       inStock: true,
-      isPlaceholder: discoveredWeddingPhotos[2] === undefined,
+      isPlaceholder: wedding4TierMedia.length === 0,
       placeholderMeta: {
         slotCode: 'WED-03',
         recommendedAssetPath: 'public/assets/cakes/wedding-grand-4-tier.jpeg',
@@ -577,7 +575,7 @@ function buildCuratedProducts(): {
         servesRange: '180 – 250 guests',
         designStyle: 'Grand Champagne Cascade & Sugar Blooms',
       },
-      media: claimWeddingSlot(2, '4-Tier Grand Champagne Cascade Centerpiece'),
+      media: wedding4TierMedia,
       variants: [
         { id: '4-tier-signature', label: '4-Tier Signature Reception', serves: '180 – 220 guests', priceGhs: 6800 },
         { id: '4-tier-couture', label: '4-Tier Couture + Cupcake Tower (60 pcs)', serves: '240 – 300 guests', priceGhs: 8500 },
