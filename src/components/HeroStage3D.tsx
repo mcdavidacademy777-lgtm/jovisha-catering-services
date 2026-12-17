@@ -7,9 +7,7 @@ import {
   Clock,
   Film,
   Image as ImageIcon,
-  Layers,
   MapPin,
-  MessageCircle,
   Plus,
   Sparkles,
   Truck,
@@ -47,32 +45,32 @@ const HERO_FEATURE_SLOTS: HeroFeatureSlot[] = [
   {
     productId: 'cake-golden-milestone-citrus',
     pillarLabel: 'Celebration Cake',
-    dockLabel: 'Celebration Cake',
-    accentPitch: 'Gold Pearls & Citrus Crest',
+    dockLabel: 'Celebration',
+    accentPitch: 'Gold Pearls & Citrus',
   },
   {
-    productId: 'cake-royal-princess-buttercream',
-    pillarLabel: 'Birthday Cake',
-    dockLabel: 'Birthday Cake',
-    accentPitch: 'Lavender & Berry Ruffles',
+    productId: 'wedding-3-tier-royal-adenta',
+    pillarLabel: 'Wedding Cake',
+    dockLabel: 'Wedding',
+    accentPitch: '3-Tier Royal Kente Gold',
   },
   {
     productId: 'cake-assorted-gourmet-loaves',
     pillarLabel: 'Loaf Cakes',
     dockLabel: 'Loaf Cakes',
-    accentPitch: '4 Assorted Oven-Fresh Loaves',
+    accentPitch: '4 Oven-Fresh Flavors',
   },
   {
     productId: 'dessert-chocolate-vanilla-parfait',
     pillarLabel: 'Parfait Cup',
-    dockLabel: 'Parfait Cup',
-    accentPitch: 'Chilled Layered Dome Cup',
+    dockLabel: 'Parfaits',
+    accentPitch: 'Chilled Dome Cup',
   },
   {
     productId: 'pastry-ghanaian-meat-pies',
-    pillarLabel: 'Savory Pastry Tray',
-    dockLabel: 'Savory Pastry',
-    accentPitch: 'Golden Flaky Meat Pies',
+    pillarLabel: 'Savory Pastry',
+    dockLabel: 'Meat Pies',
+    accentPitch: 'Golden Flaky Trays',
   },
 ];
 
@@ -131,7 +129,7 @@ export function HeroStage3D({
     productId: products[0]?.id ?? '',
     pillarLabel: 'Signature Bake',
     dockLabel: 'Signature',
-    accentPitch: 'Handcrafted in Adenta',
+    accentPitch: 'Baked Fresh Daily',
     product: products[0],
   };
 
@@ -185,9 +183,9 @@ export function HeroStage3D({
   return (
     <section
       id="top"
-      className="relative overflow-hidden border-b border-[#C6E2F7] pb-16 pt-10 sm:pb-20 sm:pt-14 lg:pb-24 lg:pt-16"
+      className="relative overflow-hidden border-b border-[#C6E2F7] pb-12 pt-8 sm:pb-16 sm:pt-12 lg:pb-20 lg:pt-14"
     >
-      {/* Full-Bleed Ambient Hero Background Video + Soft #DCEEFB Scrim + Warm Champagne-Gold Glow */}
+      {/* Full-Bleed Ambient Hero Background Video + #DCEEFB Scrim + Warm Champagne-Gold Glow */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 overflow-hidden"
@@ -196,7 +194,7 @@ export function HeroStage3D({
           <img
             src={HERO_BG_POSTER_SRC}
             alt=""
-            className="h-full w-full scale-105 object-cover opacity-20"
+            className="h-full w-full scale-105 object-cover opacity-18"
           />
         ) : (
           <video
@@ -208,134 +206,111 @@ export function HeroStage3D({
             loop
             playsInline
             preload="auto"
-            className="h-full w-full scale-105 object-cover opacity-32 blur-[1px]"
+            className="h-full w-full scale-105 object-cover opacity-28 blur-[1px]"
           />
         )}
 
-        {/* Translucent ice sky-blue #DCEEFB wash for razor-sharp cocoa typography */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#DCEEFB]/90 via-[#DCEEFB]/76 to-[#DCEEFB]/86" />
-        <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#DCEEFB] via-[#DCEEFB]/60 to-transparent" />
+        {/* Translucent #DCEEFB ice sky-blue wash */}
+        <div className="absolute inset-0 bg-gradient-to-br from-[#DCEEFB]/92 via-[#DCEEFB]/78 to-[#DCEEFB]/88" />
+        <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#DCEEFB] via-[#DCEEFB]/60 to-transparent" />
 
-        {/* Layered warm champagne-gold (#C89B54) radial ambient glows */}
+        {/* Subtle warm champagne-gold (#C89B54) radial glows */}
         <div
-          className="absolute -left-24 top-4 h-[460px] w-[520px] rounded-full blur-3xl"
+          className="absolute -left-24 top-0 h-[420px] w-[500px] rounded-full blur-3xl"
           style={{
             background:
-              'radial-gradient(circle, rgba(200, 155, 84, 0.28) 0%, rgba(230, 197, 135, 0.14) 42%, transparent 72%)',
+              'radial-gradient(circle, rgba(200, 155, 84, 0.26) 0%, rgba(230, 197, 135, 0.13) 42%, transparent 72%)',
           }}
         />
         <div
-          className="absolute -right-20 top-12 h-[540px] w-[620px] rounded-full blur-3xl"
+          className="absolute -right-20 top-8 h-[500px] w-[580px] rounded-full blur-3xl"
           style={{
             background:
-              'radial-gradient(circle, rgba(200, 155, 84, 0.34) 0%, rgba(230, 197, 135, 0.18) 40%, transparent 74%)',
-          }}
-        />
-        <div
-          className="absolute bottom-0 left-1/2 h-56 w-[760px] -translate-x-1/2 rounded-full blur-3xl"
-          style={{
-            background:
-              'radial-gradient(ellipse at center, rgba(200, 155, 84, 0.22) 0%, transparent 72%)',
+              'radial-gradient(circle, rgba(200, 155, 84, 0.30) 0%, rgba(230, 197, 135, 0.16) 40%, transparent 74%)',
           }}
         />
       </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
-          {/* Left Editorial Column */}
+        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-10">
+          {/* Left Concise Editorial Banner Copy */}
           <div className="lg:col-span-6">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/95 px-3.5 py-1.5 text-xs font-semibold text-[#4A2B1F] shadow-xs">
-              <Sparkles className="h-3.5 w-3.5 text-[#A83B57]" />
-              <span>Baked Fresh Daily in Adenta, Accra</span>
-              <span className="h-1 w-1 rounded-full bg-[#C89B54]" />
-              <span className="text-[#966B2B]">GHS Pricing</span>
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/95 px-3.5 py-1 text-xs font-semibold text-[#4A2B1F] shadow-xs">
+              <Sparkles className="h-3.5 w-3.5 text-[#C89B54]" />
+              <span>Adenta, Accra · Baked Fresh Daily</span>
             </div>
 
-            <h1 className="mt-6 font-display text-5xl font-bold leading-[1.03] tracking-tight text-[#2C1810] sm:text-6xl lg:text-[4.15rem]">
+            <h1 className="mt-5 font-display text-5xl font-bold leading-[1.03] tracking-tight text-[#2C1810] sm:text-6xl lg:text-[4.2rem]">
               Sculpted Cakes &amp;{' '}
-              <span className="relative inline-block text-[#A83B57]">
-                Artisan Catering
-                <span
-                  aria-hidden="true"
-                  className="absolute -bottom-1 left-0 h-2 w-full rounded-full bg-[#E6C587]/45"
-                />
-              </span>{' '}
-              for Every Accra Celebration.
+              <span className="text-[#A83B57]">Artisan Catering.</span>
             </h1>
 
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-[#5C3D30] sm:text-lg">
-              Explore celebration &amp; graduation cakes, oven-fresh loaf trays,
-              chilled parfait cups, flaky Ghanaian meat pies, and bespoke
-              multi-tier wedding centerpieces crafted by{' '}
-              <strong className="font-semibold text-[#2C1810]">
-                {BRAND_INFO.name}
-              </strong>
-              .
+            <p className="mt-4 max-w-lg text-base leading-relaxed text-[#4A2B1F] sm:text-lg">
+              Celebration &amp; wedding cakes, chilled parfait cups, and golden
+              Ghanaian pastries — ordered effortlessly in GH₵.
             </p>
 
-            {/* Primary CTA Buttons */}
+            {/* Bold Primary SHOP NOW CTA + Secondary Custom Button */}
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <a
                 href="#catalog"
-                className="gold-shimmer-line relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-[#2C1810] px-6 py-3.5 text-sm font-semibold text-[#FFFFFF] shadow-patisserie transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#43251A]"
+                className="gold-shimmer-line relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-[#A83B57] px-7 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-white shadow-patisserie transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#C65370]"
               >
-                <span>Explore Full Menu</span>
-                <ArrowRight className="h-4 w-4 text-[#E6C587]" />
+                <span>SHOP NOW</span>
+                <ArrowRight className="h-4 w-4" />
               </a>
 
               <a
                 href="#custom-studio"
-                className="inline-flex items-center gap-2 rounded-full border border-[#A83B57]/40 bg-[#FFFFFF] px-5 py-3.5 text-sm font-semibold text-[#A83B57] shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#F7E0E6]/65"
+                className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/95 px-5 py-3.5 text-sm font-semibold text-[#2C1810] shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C89B54] hover:text-[#A83B57]"
               >
-                <Sparkles className="h-4 w-4" />
                 <span>Custom Cake Studio</span>
-              </a>
-
-              <a
-                href={BRAND_INFO.whatsappUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/90 px-4 py-3.5 text-sm font-semibold text-[#4A2B1F] transition-all hover:border-[#2C1810]/40 hover:bg-[#FFFFFF]"
-              >
-                <MessageCircle className="h-4 w-4 text-[#A83B57]" />
-                <span>{BRAND_INFO.phoneDisplay}</span>
               </a>
             </div>
 
-            {/* Instant Jump-to-Category Pills */}
-            <div className="mt-8">
-              <p className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#966B2B]">
-                <Layers className="h-3.5 w-3.5 text-[#A83B57]" />
-                Jump Straight Into A Category
-              </p>
-              <div className="mt-2.5 flex flex-wrap gap-2">
-                {categoryJumpItems.map((category) => (
-                  <button
-                    key={category.id}
-                    type="button"
-                    onClick={() =>
-                      onJumpToCategory(category.id as ProductCategory)
-                    }
-                    className="group inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/95 px-3.5 py-2 text-xs font-semibold text-[#2C1810] shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#A83B57] hover:bg-[#2C1810] hover:text-[#FFFFFF]"
-                  >
-                    <span>{category.shortLabel}</span>
-                    <ArrowRight className="h-3 w-3 text-[#C89B54] transition-transform group-hover:translate-x-0.5 group-hover:text-[#E6C587]" />
-                  </button>
-                ))}
-              </div>
+            {/* Scannable Category Shortcuts */}
+            <div className="mt-7 flex flex-wrap gap-2">
+              {categoryJumpItems.map((category) => (
+                <button
+                  key={category.id}
+                  type="button"
+                  onClick={() =>
+                    onJumpToCategory(category.id as ProductCategory)
+                  }
+                  className="cursor-pointer rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/90 px-3.5 py-1.5 text-xs font-semibold text-[#2C1810] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#C89B54] hover:bg-[#2C1810] hover:text-white"
+                >
+                  {category.shortLabel}
+                </button>
+              ))}
+            </div>
+
+            {/* Tight 3-Point Trust Bar */}
+            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-[#4A2B1F]">
+              <span className="inline-flex items-center gap-1.5">
+                <MapPin className="h-3.5 w-3.5 text-[#A83B57]" />
+                Free Adenta Pickup
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Truck className="h-3.5 w-3.5 text-[#C89B54]" />
+                Accra Delivery
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <Clock className="h-3.5 w-3.5 text-[#2C1810]" />
+                Same-Day Treats
+              </span>
             </div>
           </div>
 
-          {/* Right Interactive Multi-Plane 3D Showcase Stage */}
+          {/* Right Interactive 3D Showcase Stage */}
           <div
             ref={stageRef}
             onMouseMove={handleStageMouseMove}
             onMouseLeave={handleStageMouseLeave}
             className="perspective-stage relative min-w-0 lg:col-span-6"
           >
-            <div className="relative mx-auto w-full max-w-lg">
-              {/* Interactive Stage Depth Hint + Prev/Next */}
-              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <div className="relative mx-auto w-full max-w-md lg:max-w-lg">
+              {/* Top Stage Controls */}
+              <div className="mb-2.5 flex items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFFFFF]/95 px-3 py-1 text-[11px] font-semibold text-[#4A2B1F] ring-1 ring-[#C6E2F7]">
                   <Sparkles className="h-3 w-3 text-[#C89B54]" />
                   {currentEntry.pillarLabel} · {activeIndex + 1}/
@@ -351,17 +326,17 @@ export function HeroStage3D({
                           mode === 'image' ? 'video' : 'image'
                         )
                       }
-                      className="inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-[#A83B57] px-3 py-1 text-[11px] font-semibold text-white shadow-xs transition-colors hover:bg-[#C65370]"
+                      className="inline-flex cursor-pointer items-center gap-1 rounded-full bg-[#A83B57] px-3 py-1 text-[11px] font-semibold text-white transition-colors hover:bg-[#C65370]"
                     >
                       {effectiveMediaMode === 'video' ? (
                         <>
                           <ImageIcon className="h-3 w-3" />
-                          <span>Show Photo</span>
+                          <span>Photo</span>
                         </>
                       ) : (
                         <>
                           <Film className="h-3 w-3" />
-                          <span>Play Reel</span>
+                          <span>Clip</span>
                         </>
                       )}
                     </button>
@@ -370,33 +345,32 @@ export function HeroStage3D({
                   <button
                     type="button"
                     onClick={() => selectIndex(activeIndex - 1)}
-                    aria-label="Previous signature creation"
-                    className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#C6E2F7] bg-[#FFFFFF] text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FFFFFF]"
+                    aria-label="Previous featured item"
+                    className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#C6E2F7] bg-[#FFFFFF] text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-white"
                   >
                     <ChevronLeft className="h-4 w-4" />
                   </button>
                   <button
                     type="button"
                     onClick={() => selectIndex(activeIndex + 1)}
-                    aria-label="Next signature creation"
-                    className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#C6E2F7] bg-[#FFFFFF] text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-[#FFFFFF]"
+                    aria-label="Next featured item"
+                    className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#C6E2F7] bg-[#FFFFFF] text-[#2C1810] transition-colors hover:bg-[#2C1810] hover:text-white"
                   >
                     <ChevronRight className="h-4 w-4" />
                   </button>
                 </div>
               </div>
 
-              {/* Dedicated Hero Card Stage (Isolated from bottom thumbnail dock) */}
+              {/* Isolated 3D Card Frame */}
               <div className="relative w-full">
-                {/* Centerpiece 3D Perspective Card */}
                 <Tilt3DCard
-                  maxTilt={11}
-                  scale={1.02}
+                  maxTilt={10}
+                  scale={1.018}
                   perspective={1250}
-                  className="rounded-[2.1rem] border border-[#C6E2F7] bg-[#FFFFFF] p-3 shadow-patisserie"
+                  className="rounded-[2rem] border border-[#C6E2F7] bg-[#FFFFFF] p-2.5 shadow-patisserie"
                 >
-                  <div className="preserve-3d relative overflow-hidden rounded-[1.55rem] bg-[#DCEEFB]">
-                    <div className="aspect-[4/4.25] w-full overflow-hidden">
+                  <div className="preserve-3d relative overflow-hidden rounded-[1.45rem] bg-[#DCEEFB]">
+                    <div className="aspect-[4/4.05] w-full overflow-hidden">
                       {effectiveMediaMode === 'video' && heroVideo ? (
                         <video
                           key={heroVideo.id}
@@ -413,34 +387,28 @@ export function HeroStage3D({
                           key={heroImage.id}
                           src={heroImage.src}
                           alt={currentHero.name}
-                          className="h-full w-full object-cover transition-transform duration-700 hover:scale-106"
+                          className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
                         />
                       ) : null}
                     </div>
 
-                    {/* Subtle warm gradient scrim */}
                     {effectiveMediaMode === 'image' && (
-                      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#2C1810]/92 via-[#2C1810]/48 to-transparent" />
+                      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-[#2C1810]/90 via-[#2C1810]/45 to-transparent" />
                     )}
 
-                    {/* Floating 3D top-left badge */}
-                    <div className="translate-z-28 absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-[#FFFFFF]/94 px-3 py-1.5 text-xs font-semibold text-[#2C1810] shadow-md backdrop-blur-md">
+                    <div className="translate-z-28 absolute left-3.5 top-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#FFFFFF]/94 px-3 py-1 text-xs font-semibold text-[#2C1810] shadow-md backdrop-blur-md">
                       <Award className="h-3.5 w-3.5 text-[#C89B54]" />
                       <span>{currentEntry.accentPitch}</span>
                     </div>
 
-                    {/* Floating 3D bottom info bar */}
                     {effectiveMediaMode === 'image' && currentHero && (
-                      <div className="translate-z-40 absolute inset-x-4 bottom-4 flex flex-col gap-3 text-[#FFFFFF] sm:flex-row sm:items-end sm:justify-between">
+                      <div className="translate-z-40 absolute inset-x-4 bottom-4 flex flex-col gap-2.5 text-white sm:flex-row sm:items-end sm:justify-between">
                         <div className="min-w-0">
-                          <p className="text-[11px] font-semibold uppercase tracking-widest text-[#E6C587]">
-                            {currentEntry.pillarLabel}
-                          </p>
-                          <h2 className="font-display text-2xl font-bold leading-tight sm:text-[1.75rem]">
+                          <h2 className="font-display text-2xl font-bold leading-tight">
                             {currentHero.name}
                           </h2>
-                          <p className="mt-0.5 text-xs text-[#DCEEFB]/95">
-                            {currentHero.unitLabel} ·{' '}
+                          <p className="mt-0.5 text-xs text-[#DCEEFB]">
+                            Starting at{' '}
                             <strong className="text-[#E6C587]">
                               {formatGhsCompact(currentHero.priceGhs)}
                             </strong>
@@ -465,7 +433,7 @@ export function HeroStage3D({
                             ) : (
                               <>
                                 <Plus className="h-3.5 w-3.5" />
-                                <span>Quick Add</span>
+                                <span>Add</span>
                               </>
                             )}
                           </button>
@@ -475,7 +443,7 @@ export function HeroStage3D({
                             onClick={() => onInspectProduct(currentHero)}
                             className="cursor-pointer rounded-full bg-[#A83B57] px-3.5 py-2 text-xs font-semibold text-white shadow-lg transition-colors hover:bg-[#C65370]"
                           >
-                            Sizes &amp; Info
+                            Details
                           </button>
                         </div>
                       </div>
@@ -483,26 +451,26 @@ export function HeroStage3D({
                   </div>
                 </Tilt3DCard>
 
-                {/* Parallax Floating Logo Medallion (Docked cleanly at upper-right inside container bounds) */}
+                {/* Subtle Floating Crest Medallion */}
                 <div
                   style={{
-                    transform: `translate3d(${(-parallax.x * 16).toFixed(
+                    transform: `translate3d(${(-parallax.x * 14).toFixed(
                       1
-                    )}px, ${(-parallax.y * 14).toFixed(1)}px, 45px)`,
+                    )}px, ${(-parallax.y * 12).toFixed(1)}px, 40px)`,
                     transition: 'transform 220ms cubic-bezier(0.22, 1, 0.36, 1)',
                   }}
-                  className="pointer-events-none absolute right-3 top-3 z-20 hidden h-20 w-20 overflow-hidden rounded-full border-4 border-[#FFFFFF] bg-[#FFFFFF] ring-2 ring-[#C89B54]/70 shadow-gold-glow sm:block"
+                  className="pointer-events-none absolute right-3 top-3 z-20 hidden h-16 w-16 overflow-hidden rounded-full border-4 border-[#FFFFFF] bg-[#FFFFFF] ring-2 ring-[#C89B54]/75 shadow-gold-glow sm:block"
                 >
                   <img
                     src={BRAND_INFO.logoSrc}
-                    alt="Jovisha Catering Services Medallion"
+                    alt="Jovisha Catering Services crest"
                     className="h-full w-full object-cover"
                   />
                 </div>
               </div>
 
-              {/* Labeled 5-Item Signature Switcher Dock (Clean spacing, zero clipping at any screen width) */}
-              <div className="mt-4 grid w-full grid-cols-3 gap-2 sm:mt-5 sm:grid-cols-5">
+              {/* 5-Item Thumbnail Switcher */}
+              <div className="mt-3.5 grid w-full grid-cols-3 gap-2 sm:grid-cols-5">
                 {featuredEntries.map((entry, idx) => {
                   const thumb = entry.product.media.find(
                     (m) => m.type === 'image'
@@ -513,7 +481,7 @@ export function HeroStage3D({
                       key={entry.productId}
                       type="button"
                       onClick={() => selectIndex(idx)}
-                      className={`group flex min-w-0 w-full cursor-pointer flex-col items-center gap-1.5 overflow-hidden rounded-2xl border p-1.5 text-center transition-all duration-300 ${
+                      className={`group flex min-w-0 w-full cursor-pointer flex-col items-center gap-1 overflow-hidden rounded-2xl border p-1.5 text-center transition-all duration-300 ${
                         isActive
                           ? '-translate-y-0.5 border-[#A83B57] bg-[#FFFFFF] shadow-gold-glow ring-1 ring-[#A83B57]/25'
                           : 'border-[#C6E2F7] bg-[#FFFFFF]/88 opacity-90 hover:opacity-100'
@@ -539,51 +507,6 @@ export function HeroStage3D({
                   );
                 })}
               </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Service Highlights Ribbon */}
-        <div className="mt-14 grid gap-3 rounded-3xl border border-[#C6E2F7] bg-[#FFFFFF]/95 p-4 shadow-xs sm:grid-cols-3 sm:p-5">
-          <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#DCEEFB] text-[#A83B57]">
-              <Truck className="h-5 w-5" />
-            </div>
-            <div>
-              <p className="text-sm font-semibold text-[#2C1810]">
-                Adenta Pickup &amp; Accra Delivery
-              </p>
-              <p className="text-xs text-[#6B4A3D]">
-                Safe delivery across Adenta, Madina, East Legon, Airport &amp; Tema
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#DCEEFB] text-[#966B2B]">
-              <Clock className="h-5 w-5" />
-            </div>
-            <div>
-              <p className="text-sm font-semibold text-[#2C1810]">
-                Same-Day Loaves, Parfaits &amp; Pies
-              </p>
-              <p className="text-xs text-[#6B4A3D]">
-                48 hrs for celebration cakes · 2–4 weeks for multi-tier weddings
-              </p>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-3.5">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#DCEEFB] text-[#2C1810]">
-              <MapPin className="h-5 w-5" />
-            </div>
-            <div>
-              <p className="text-sm font-semibold text-[#2C1810]">
-                Saved Locally, Ordered Instantly
-              </p>
-              <p className="text-xs text-[#6B4A3D]">
-                Bag, custom requests &amp; drafts persist automatically on your device
-              </p>
             </div>
           </div>
         </div>
