@@ -1,14 +1,14 @@
 import { CheckCircle2, MessageCircle } from 'lucide-react';
 import { useCallback, useEffect, useState } from 'react';
 import { CatalogSection } from './components/CatalogSection';
-import { CraftHeritageSection } from './components/CraftHeritageSection';
-import { CustomCateringStudio } from './components/CustomCateringStudio';
+import { DeliveryCateringBanner } from './components/DeliveryCateringBanner';
 import { Footer } from './components/Footer';
 import { HeroStage3D } from './components/HeroStage3D';
 import { Navbar } from './components/Navbar';
-import { OrderingGuideSection } from './components/OrderingGuideSection';
 import { ProductDetailModal } from './components/ProductDetailModal';
 import { ShoppingBagDrawer } from './components/ShoppingBagDrawer';
+import { SplitShowcaseSection } from './components/SplitShowcaseSection';
+import { TestimonialsSection } from './components/TestimonialsSection';
 import { VideoReelsSection } from './components/VideoReelsSection';
 import { BRAND_INFO } from './data/catalog';
 import { StoreProvider, useStore } from './hooks/useStore';
@@ -16,11 +16,10 @@ import type { Product, ProductCategory } from './types/store';
 
 const TRACKED_SECTIONS = [
   'catalog',
-  'wedding-collection',
   'kitchen-reels',
-  'custom-studio',
-  'our-craft',
   'ordering-guide',
+  'our-craft',
+  'custom-studio',
 ] as const;
 
 function StorefrontContent() {
@@ -34,7 +33,6 @@ function StorefrontContent() {
     preferredMedia?: 'image' | 'video';
   } | null>(null);
 
-  // Sync active navigation underline smoothly while scrolling
   useEffect(() => {
     const handleScroll = () => {
       if (window.scrollY < 260) {
@@ -45,7 +43,8 @@ function StorefrontContent() {
       }
 
       const scrollOffset = window.scrollY + 180;
-      let current = activeCategory === 'wedding-tiered' ? 'wedding-collection' : 'catalog';
+      let current =
+        activeCategory === 'wedding-tiered' ? 'wedding-collection' : 'catalog';
 
       for (const id of TRACKED_SECTIONS) {
         const el = document.getElementById(id);
@@ -124,30 +123,24 @@ function StorefrontContent() {
           activeCategory={activeCategory}
           onSelectCategory={setActiveCategory}
           onInspectProduct={handleInspectProduct}
-          onCustomizeWedding={handleCustomizeProduct}
         />
 
         <div aria-hidden="true" className="golden-section-seam" />
 
         <VideoReelsSection onInspectProduct={handleInspectProduct} />
 
-        <div aria-hidden="true" className="golden-section-seam" />
+        <DeliveryCateringBanner
+          onOpenCustom={() => smoothScrollTo('custom-studio')}
+        />
 
-        <CustomCateringStudio />
-
-        <div aria-hidden="true" className="golden-section-seam" />
-
-        <CraftHeritageSection onJumpToCategory={handleJumpToCategory} />
+        <TestimonialsSection />
 
         <div aria-hidden="true" className="golden-section-seam" />
 
-        <OrderingGuideSection />
+        <SplitShowcaseSection onJumpToCategory={handleJumpToCategory} />
       </main>
 
-      <Footer
-        onJumpToCategory={handleJumpToCategory}
-        onScrollToSection={smoothScrollTo}
-      />
+      <Footer />
 
       <ProductDetailModal
         product={inspectedState?.product ?? null}
@@ -163,11 +156,11 @@ function StorefrontContent() {
         href={BRAND_INFO.whatsappUrl}
         target="_blank"
         rel="noreferrer"
-        aria-label="Chat with Jovisha Catering Services on WhatsApp (024 652 1157)"
+        aria-label="Chat with Jovisha Catering Services on WhatsApp (024 6521157)"
         className="fixed bottom-4 right-4 z-30 inline-flex items-center gap-2 rounded-full bg-[#A83B57] px-4 py-3 text-xs font-semibold text-white shadow-patisserie transition-all duration-300 hover:-translate-y-1 hover:bg-[#C65370] sm:bottom-5 sm:right-5"
       >
         <MessageCircle className="h-4 w-4" />
-        <span className="hidden sm:inline">WhatsApp · 024 652 1157</span>
+        <span className="hidden sm:inline">WhatsApp · 024 6521157</span>
       </a>
 
       {/* Toast Feedback Banner */}

@@ -21,9 +21,9 @@ const NAV_LINKS = [
   { id: 'catalog', label: 'Menu' },
   { id: 'wedding-collection', label: 'Wedding' },
   { id: 'kitchen-reels', label: 'Reels' },
-  { id: 'custom-studio', label: 'Custom Cake' },
-  { id: 'our-craft', label: 'Our Craft' },
   { id: 'ordering-guide', label: 'Delivery' },
+  { id: 'our-craft', label: 'Reviews' },
+  { id: 'custom-studio', label: 'Custom' },
 ];
 
 export function Navbar({
