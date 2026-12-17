@@ -112,11 +112,13 @@ function StorefrontContent() {
         onJumpToCategory={handleJumpToCategory}
       />
 
-      <main>
+      <main className="relative">
         <HeroStage3D
           onInspectProduct={handleInspectProduct}
           onJumpToCategory={handleJumpToCategory}
         />
+
+        <div aria-hidden="true" className="golden-section-seam" />
 
         <CatalogSection
           activeCategory={activeCategory}
@@ -125,11 +127,19 @@ function StorefrontContent() {
           onCustomizeWedding={handleCustomizeProduct}
         />
 
+        <div aria-hidden="true" className="golden-section-seam" />
+
         <VideoReelsSection onInspectProduct={handleInspectProduct} />
+
+        <div aria-hidden="true" className="golden-section-seam" />
 
         <CustomCateringStudio />
 
+        <div aria-hidden="true" className="golden-section-seam" />
+
         <CraftHeritageSection onJumpToCategory={handleJumpToCategory} />
+
+        <div aria-hidden="true" className="golden-section-seam" />
 
         <OrderingGuideSection />
       </main>

@@ -10,17 +10,19 @@ import {
   Layers,
   MapPin,
   MessageCircle,
-  Play,
   Plus,
   Sparkles,
   Truck,
 } from 'lucide-react';
-import { useCallback, useMemo, useRef, useState, type MouseEvent } from 'react';
 import {
-  BRAND_INFO,
-  CATALOG_CATEGORIES,
-  VIDEO_REELS,
-} from '../data/catalog';
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type MouseEvent,
+} from 'react';
+import { BRAND_INFO, CATALOG_CATEGORIES } from '../data/catalog';
 import { useStore } from '../hooks/useStore';
 import { formatGhsCompact } from '../utils/format';
 import { Tilt3DCard } from './Tilt3DCard';
@@ -37,6 +39,9 @@ interface HeroFeatureSlot {
   dockLabel: string;
   accentPitch: string;
 }
+
+const HERO_BG_VIDEO_SRC = '/assets/cakes/loaf-cakes-showcase.mp4';
+const HERO_BG_POSTER_SRC = '/assets/cakes/assorted-loaf-cakes-tray.jpeg';
 
 const HERO_FEATURE_SLOTS: HeroFeatureSlot[] = [
   {
@@ -77,6 +82,34 @@ export function HeroStage3D({
 }: HeroStage3DProps) {
   const { products, addToBag } = useStore();
   const stageRef = useRef<HTMLDivElement>(null);
+  const bgVideoRef = useRef<HTMLVideoElement>(null);
+
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(() =>
+    typeof window !== 'undefined'
+      ? window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      : false
+  );
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const syncPreference = () => setPrefersReducedMotion(mq.matches);
+    syncPreference();
+    mq.addEventListener('change', syncPreference);
+    return () => mq.removeEventListener('change', syncPreference);
+  }, []);
+
+  useEffect(() => {
+    const videoEl = bgVideoRef.current;
+    if (!videoEl) return;
+    if (prefersReducedMotion) {
+      videoEl.pause();
+    } else {
+      videoEl.play().catch(() => {
+        // Ignore browser autoplay restrictions cleanly
+      });
+    }
+  }, [prefersReducedMotion]);
 
   const featuredEntries = useMemo(() => {
     return HERO_FEATURE_SLOTS.map((slot) => {
@@ -107,8 +140,6 @@ export function HeroStage3D({
   const heroVideo = currentHero?.media.find((m) => m.type === 'video');
   const effectiveMediaMode =
     heroMediaMode === 'video' && heroVideo ? 'video' : 'image';
-
-  const ambientReel = VIDEO_REELS[0];
 
   const handleStageMouseMove = useCallback(
     (event: MouseEvent<HTMLDivElement>) => {
@@ -156,13 +187,60 @@ export function HeroStage3D({
       id="top"
       className="relative overflow-hidden border-b border-[#C6E2F7] pb-16 pt-10 sm:pb-20 sm:pt-14 lg:pb-24 lg:pt-16"
     >
-      {/* Decorative atmospheric blobs */}
+      {/* Full-Bleed Ambient Hero Background Video + Soft #DCEEFB Scrim + Warm Champagne-Gold Glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-0 -z-10 h-[560px] w-[820px] -translate-x-1/2 rounded-full bg-gradient-to-b from-[#FFFFFF]/80 via-[#C6E2F7]/50 to-transparent blur-3xl"
-      />
+        className="pointer-events-none absolute inset-0 overflow-hidden"
+      >
+        {prefersReducedMotion ? (
+          <img
+            src={HERO_BG_POSTER_SRC}
+            alt=""
+            className="h-full w-full scale-105 object-cover opacity-20"
+          />
+        ) : (
+          <video
+            ref={bgVideoRef}
+            src={HERO_BG_VIDEO_SRC}
+            poster={HERO_BG_POSTER_SRC}
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            className="h-full w-full scale-105 object-cover opacity-32 blur-[1px]"
+          />
+        )}
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        {/* Translucent ice sky-blue #DCEEFB wash for razor-sharp cocoa typography */}
+        <div className="absolute inset-0 bg-gradient-to-br from-[#DCEEFB]/90 via-[#DCEEFB]/76 to-[#DCEEFB]/86" />
+        <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#DCEEFB] via-[#DCEEFB]/60 to-transparent" />
+
+        {/* Layered warm champagne-gold (#C89B54) radial ambient glows */}
+        <div
+          className="absolute -left-24 top-4 h-[460px] w-[520px] rounded-full blur-3xl"
+          style={{
+            background:
+              'radial-gradient(circle, rgba(200, 155, 84, 0.28) 0%, rgba(230, 197, 135, 0.14) 42%, transparent 72%)',
+          }}
+        />
+        <div
+          className="absolute -right-20 top-12 h-[540px] w-[620px] rounded-full blur-3xl"
+          style={{
+            background:
+              'radial-gradient(circle, rgba(200, 155, 84, 0.34) 0%, rgba(230, 197, 135, 0.18) 40%, transparent 74%)',
+          }}
+        />
+        <div
+          className="absolute bottom-0 left-1/2 h-56 w-[760px] -translate-x-1/2 rounded-full blur-3xl"
+          style={{
+            background:
+              'radial-gradient(ellipse at center, rgba(200, 155, 84, 0.22) 0%, transparent 72%)',
+          }}
+        />
+      </div>
+
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left Editorial Column */}
           <div className="lg:col-span-6">
@@ -421,67 +499,7 @@ export function HeroStage3D({
                     className="h-full w-full object-cover"
                   />
                 </div>
-
-                {/* Parallax Floating Live 360° Kitchen Reel (Docked cleanly along upper-left edge, zero overlap with switcher) */}
-                {effectiveMediaMode === 'image' && ambientReel && (
-                  <a
-                    href="#kitchen-reels"
-                    style={{
-                      transform: `translate3d(${(parallax.x * 14).toFixed(
-                        1
-                      )}px, ${(parallax.y * 12).toFixed(1)}px, 40px)`,
-                      transition:
-                        'transform 240ms cubic-bezier(0.22, 1, 0.36, 1)',
-                    }}
-                    className="group absolute left-3 top-[4.75rem] z-20 hidden w-40 overflow-hidden rounded-2xl border border-[#C89B54]/55 bg-[#2C1810]/95 p-1.5 text-[#FFFFFF] shadow-patisserie backdrop-blur-md transition-colors hover:border-[#E6C587] sm:block xl:-left-6 xl:w-44"
-                  >
-                    <div className="relative h-20 w-full overflow-hidden rounded-xl bg-black">
-                      <video
-                        src={ambientReel.src}
-                        muted
-                        loop
-                        autoPlay
-                        playsInline
-                        className="h-full w-full object-cover opacity-90"
-                      />
-                      <span className="absolute right-2 top-2 inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#A83B57] text-white shadow">
-                        <Play className="h-3 w-3 fill-current" />
-                      </span>
-                    </div>
-                    <div className="px-1.5 pb-1 pt-1.5">
-                      <p className="text-[10px] font-semibold uppercase tracking-wider text-[#E6C587]">
-                        360° Kitchen Reel
-                      </p>
-                      <p className="truncate text-[11px] font-semibold">
-                        {ambientReel.title}
-                      </p>
-                    </div>
-                  </a>
-                )}
               </div>
-
-              {/* Compact Mobile Reel Link (Shown below hero card on small viewports, zero image overlap) */}
-              {ambientReel && (
-                <a
-                  href="#kitchen-reels"
-                  className="mt-3 flex items-center justify-between gap-3 rounded-2xl border border-[#C89B54]/40 bg-[#2C1810] px-3.5 py-2.5 text-[#FFFFFF] shadow-sm sm:hidden"
-                >
-                  <div className="flex min-w-0 items-center gap-2.5">
-                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#A83B57] text-white">
-                      <Play className="h-3.5 w-3.5 translate-x-0.5 fill-current" />
-                    </span>
-                    <div className="min-w-0">
-                      <p className="text-[10px] font-semibold uppercase tracking-wider text-[#E6C587]">
-                        360° Kitchen Reel
-                      </p>
-                      <p className="truncate text-xs font-semibold">
-                        {ambientReel.title}
-                      </p>
-                    </div>
-                  </div>
-                  <ArrowRight className="h-4 w-4 shrink-0 text-[#E6C587]" />
-                </a>
-              )}
 
               {/* Labeled 5-Item Signature Switcher Dock (Clean spacing, zero clipping at any screen width) */}
               <div className="mt-4 grid w-full grid-cols-3 gap-2 sm:mt-5 sm:grid-cols-5">

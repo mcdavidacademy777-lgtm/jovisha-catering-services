@@ -71,7 +71,7 @@ export function OrderingGuideSection() {
   return (
     <section
       id="ordering-guide"
-      className="relative border-t border-[#C6E2F7] bg-[#DCEEFB] py-16 sm:py-22"
+      className="relative bg-[#DCEEFB]/60 py-16 sm:py-22"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Header */}

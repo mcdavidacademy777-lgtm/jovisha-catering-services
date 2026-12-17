@@ -65,15 +65,19 @@ export function CraftHeritageSection({
   return (
     <section
       id="our-craft"
-      className="relative overflow-hidden border-t border-[#C6E2F7] bg-gradient-to-b from-[#DCEEFB] via-[#EDF6FD] to-[#DCEEFB] py-16 sm:py-22"
+      className="relative overflow-hidden bg-gradient-to-b from-[#DCEEFB]/65 via-[#EDF6FD]/55 to-[#DCEEFB]/65 py-16 sm:py-22"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -right-28 top-16 h-80 w-80 rounded-full bg-[#FFFFFF]/70 blur-3xl"
+        className="pointer-events-none absolute -right-28 top-16 h-80 w-80 rounded-full blur-3xl"
+        style={{
+          background:
+            'radial-gradient(circle, rgba(200, 155, 84, 0.24) 0%, transparent 72%)',
+        }}
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-24 bottom-12 h-72 w-72 rounded-full bg-[#C6E2F7]/65 blur-3xl"
+        className="pointer-events-none absolute -left-24 bottom-12 h-72 w-72 rounded-full bg-[#C6E2F7]/55 blur-3xl"
       />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
