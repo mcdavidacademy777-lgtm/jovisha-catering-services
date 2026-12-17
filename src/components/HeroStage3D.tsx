@@ -189,7 +189,7 @@ export function HeroStage3D({
       id="top"
       className="relative overflow-hidden border-b border-[#C6E2F7] pb-12 pt-8 sm:pb-16 sm:pt-12 lg:pb-20 lg:pt-14"
     >
-      {/* Full-Bleed Ambient Hero Background Video + #DCEEFB Scrim + Warm Champagne-Gold Glow */}
+      {/* Full-Bleed Ambient Hero Background Video + Light #DCEEFB Scrim + Warm Champagne-Gold Glow */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 overflow-hidden"
@@ -198,7 +198,7 @@ export function HeroStage3D({
           <img
             src={HERO_BG_POSTER_SRC}
             alt=""
-            className="h-full w-full scale-105 object-cover opacity-18"
+            className="h-full w-full scale-102 object-cover opacity-45"
           />
         ) : (
           <video
@@ -210,98 +210,100 @@ export function HeroStage3D({
             loop
             playsInline
             preload="auto"
-            className="h-full w-full scale-105 object-cover opacity-28 blur-[1px]"
+            className="h-full w-full scale-102 object-cover opacity-75 contrast-[1.03] saturate-[1.05] sm:opacity-80 lg:opacity-85"
           />
         )}
 
-        {/* Translucent #DCEEFB ice sky-blue wash */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#DCEEFB]/92 via-[#DCEEFB]/78 to-[#DCEEFB]/88" />
-        <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#DCEEFB] via-[#DCEEFB]/60 to-transparent" />
+        {/* Light directional #DCEEFB veil so celebration candles, sparklers & guests stay clearly visible */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#DCEEFB]/62 via-[#DCEEFB]/34 to-[#DCEEFB]/22" />
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#DCEEFB] via-[#DCEEFB]/55 to-transparent" />
 
-        {/* Subtle warm champagne-gold (#C89B54) radial glows */}
+        {/* Subtle warm champagne-gold (#C89B54) radial sheen */}
         <div
-          className="absolute -left-24 top-0 h-[420px] w-[500px] rounded-full blur-3xl"
+          className="absolute -left-24 top-0 h-[380px] w-[460px] rounded-full blur-3xl"
           style={{
             background:
-              'radial-gradient(circle, rgba(200, 155, 84, 0.26) 0%, rgba(230, 197, 135, 0.13) 42%, transparent 72%)',
+              'radial-gradient(circle, rgba(200, 155, 84, 0.20) 0%, rgba(230, 197, 135, 0.08) 44%, transparent 72%)',
           }}
         />
         <div
-          className="absolute -right-20 top-8 h-[500px] w-[580px] rounded-full blur-3xl"
+          className="absolute -right-20 top-8 h-[460px] w-[540px] rounded-full blur-3xl"
           style={{
             background:
-              'radial-gradient(circle, rgba(200, 155, 84, 0.30) 0%, rgba(230, 197, 135, 0.16) 40%, transparent 74%)',
+              'radial-gradient(circle, rgba(200, 155, 84, 0.22) 0%, rgba(230, 197, 135, 0.10) 42%, transparent 74%)',
           }}
         />
       </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-10">
-          {/* Left Concise Editorial Banner Copy */}
+          {/* Left Concise Editorial Banner Copy with Soft Frosted Readability Backing */}
           <div className="lg:col-span-6">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/95 px-3.5 py-1 text-xs font-semibold text-[#4A2B1F] shadow-xs">
-              <Sparkles className="h-3.5 w-3.5 text-[#C89B54]" />
-              <span>Adenta, Accra · Baked Fresh Daily</span>
-            </div>
+            <div className="rounded-[2rem] border border-white/65 bg-[#DCEEFB]/62 p-6 shadow-[0_12px_36px_-14px_rgba(44,24,16,0.18)] backdrop-blur-md sm:p-8">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/95 px-3.5 py-1 text-xs font-semibold text-[#4A2B1F] shadow-xs">
+                <Sparkles className="h-3.5 w-3.5 text-[#C89B54]" />
+                <span>Adenta, Accra · Baked Fresh Daily</span>
+              </div>
 
-            <h1 className="mt-5 font-display text-5xl font-bold leading-[1.03] tracking-tight text-[#2C1810] sm:text-6xl lg:text-[4.2rem]">
-              Sculpted Cakes &amp;{' '}
-              <span className="text-[#A83B57]">Artisan Catering.</span>
-            </h1>
+              <h1 className="mt-5 font-display text-5xl font-bold leading-[1.03] tracking-tight text-[#2C1810] sm:text-6xl lg:text-[4.1rem]">
+                Sculpted Cakes &amp;{' '}
+                <span className="text-[#A83B57]">Artisan Catering.</span>
+              </h1>
 
-            <p className="mt-4 max-w-lg text-base leading-relaxed text-[#4A2B1F] sm:text-lg">
-              Celebration &amp; wedding cakes, chilled parfait cups, and golden
-              Ghanaian pastries — ordered effortlessly in GH₵.
-            </p>
+              <p className="mt-4 max-w-lg text-base font-medium leading-relaxed text-[#2C1810]/90 sm:text-lg">
+                Celebration &amp; wedding cakes, chilled parfait cups, and golden
+                Ghanaian pastries — ordered effortlessly in GH₵.
+              </p>
 
-            {/* Bold Primary SHOP NOW CTA + Secondary Custom Button */}
-            <div className="mt-7 flex flex-wrap items-center gap-3">
-              <a
-                href="#catalog"
-                className="gold-shimmer-line relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-[#A83B57] px-7 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-white shadow-patisserie transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#C65370]"
-              >
-                <span>SHOP NOW</span>
-                <ArrowRight className="h-4 w-4" />
-              </a>
-
-              <a
-                href="#custom-studio"
-                className="inline-flex items-center gap-2 rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/95 px-5 py-3.5 text-sm font-semibold text-[#2C1810] shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C89B54] hover:text-[#A83B57]"
-              >
-                <span>Custom Cake Studio</span>
-              </a>
-            </div>
-
-            {/* Scannable Category Shortcuts */}
-            <div className="mt-7 flex flex-wrap gap-2">
-              {categoryJumpItems.map((category) => (
-                <button
-                  key={category.id}
-                  type="button"
-                  onClick={() =>
-                    onJumpToCategory(category.id as ProductCategory)
-                  }
-                  className="cursor-pointer rounded-full border border-[#C6E2F7] bg-[#FFFFFF]/90 px-3.5 py-1.5 text-xs font-semibold text-[#2C1810] transition-all duration-200 hover:-translate-y-0.5 hover:border-[#C89B54] hover:bg-[#2C1810] hover:text-white"
+              {/* Bold Primary SHOP NOW CTA + Secondary Custom Button */}
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <a
+                  href="#catalog"
+                  className="gold-shimmer-line relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-[#A83B57] px-7 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-white shadow-patisserie transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#C65370]"
                 >
-                  {category.shortLabel}
-                </button>
-              ))}
-            </div>
+                  <span>SHOP NOW</span>
+                  <ArrowRight className="h-4 w-4" />
+                </a>
 
-            {/* Tight 3-Point Trust Bar */}
-            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-[#4A2B1F]">
-              <span className="inline-flex items-center gap-1.5">
-                <MapPin className="h-3.5 w-3.5 text-[#A83B57]" />
-                Free Adenta Pickup
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Truck className="h-3.5 w-3.5 text-[#C89B54]" />
-                Accra Delivery
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Clock className="h-3.5 w-3.5 text-[#2C1810]" />
-                Same-Day Treats
-              </span>
+                <a
+                  href="#custom-studio"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-[#FFFFFF]/95 px-5 py-3.5 text-sm font-semibold text-[#2C1810] shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C89B54] hover:text-[#A83B57]"
+                >
+                  <span>Custom Cake Studio</span>
+                </a>
+              </div>
+
+              {/* Scannable Category Shortcuts */}
+              <div className="mt-6 flex flex-wrap gap-2">
+                {categoryJumpItems.map((category) => (
+                  <button
+                    key={category.id}
+                    type="button"
+                    onClick={() =>
+                      onJumpToCategory(category.id as ProductCategory)
+                    }
+                    className="cursor-pointer rounded-full border border-white/75 bg-[#FFFFFF]/92 px-3.5 py-1.5 text-xs font-semibold text-[#2C1810] shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#C89B54] hover:bg-[#2C1810] hover:text-white"
+                  >
+                    {category.shortLabel}
+                  </button>
+                ))}
+              </div>
+
+              {/* Tight 3-Point Trust Bar */}
+              <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-semibold text-[#2C1810]">
+                <span className="inline-flex items-center gap-1.5">
+                  <MapPin className="h-3.5 w-3.5 text-[#A83B57]" />
+                  Free Adenta Pickup
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <Truck className="h-3.5 w-3.5 text-[#966B2B]" />
+                  Accra Delivery
+                </span>
+                <span className="inline-flex items-center gap-1.5">
+                  <Clock className="h-3.5 w-3.5 text-[#2C1810]" />
+                  Same-Day Treats
+                </span>
+              </div>
             </div>
           </div>
 
