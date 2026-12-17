@@ -20,7 +20,11 @@ import {
   useState,
   type MouseEvent,
 } from 'react';
-import { BRAND_INFO, CATALOG_CATEGORIES } from '../data/catalog';
+import {
+  BRAND_INFO,
+  CATALOG_CATEGORIES,
+  HERO_BACKGROUND_VIDEO_SRC,
+} from '../data/catalog';
 import { useStore } from '../hooks/useStore';
 import { formatGhsCompact } from '../utils/format';
 import { Tilt3DCard } from './Tilt3DCard';
@@ -38,8 +42,8 @@ interface HeroFeatureSlot {
   accentPitch: string;
 }
 
-const HERO_BG_VIDEO_SRC = '/assets/cakes/loaf-cakes-showcase.mp4';
-const HERO_BG_POSTER_SRC = '/assets/cakes/assorted-loaf-cakes-tray.jpeg';
+const HERO_BG_VIDEO_SRC = HERO_BACKGROUND_VIDEO_SRC;
+const HERO_BG_POSTER_SRC = '/assets/cakes/happy-birthday-gold-topper-cake.jpeg';
 
 const HERO_FEATURE_SLOTS: HeroFeatureSlot[] = [
   {

@@ -175,6 +175,16 @@ export const SCANNED_MEDIA_FILES: ScannedMediaAsset[] = [
     "sizeBytes": 1463204
   },
   {
+    "id": "videos-hero-celebration-background",
+    "folder": "videos",
+    "fileName": "hero-celebration-background.mp4",
+    "extension": ".mp4",
+    "mediaType": "video",
+    "publicPath": "/assets/videos/hero-celebration-background.mp4",
+    "src": "/assets/videos/hero-celebration-background.mp4",
+    "sizeBytes": 5868126
+  },
+  {
     "id": "videos-nyra-5th-birthday-cake-showcase",
     "folder": "videos",
     "fileName": "nyra-5th-birthday-cake-showcase.mp4",
@@ -197,14 +207,14 @@ export const SCANNED_MEDIA_FILES: ScannedMediaAsset[] = [
 ];
 
 export const MEDIA_SCAN_SUMMARY = {
-  "totalFiles": 19,
+  "totalFiles": 20,
   "imageCount": 15,
-  "videoCount": 4,
+  "videoCount": 5,
   "folderCounts": {
     "cakes": 9,
     "desserts": 2,
     "pastries": 5,
-    "videos": 2,
+    "videos": 3,
     "branding": 1
   }
 } as const;

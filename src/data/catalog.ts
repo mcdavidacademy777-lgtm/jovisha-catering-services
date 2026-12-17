@@ -11,6 +11,15 @@ import type {
   VideoReel,
 } from '../types/store';
 
+const AMBIENT_BACKGROUND_FILES = new Set(['hero-celebration-background.mp4']);
+
+const heroBackgroundAsset = SCANNED_MEDIA_FILES.find(
+  (asset) => asset.fileName === 'hero-celebration-background.mp4'
+);
+
+export const HERO_BACKGROUND_VIDEO_SRC =
+  heroBackgroundAsset?.src ?? '/assets/videos/hero-celebration-background.mp4';
+
 const logoAsset = SCANNED_MEDIA_FILES.find(
   (item) => item.folder === 'branding' && item.mediaType === 'image'
 );
@@ -583,9 +592,12 @@ function buildCuratedProducts(): {
     },
   ];
 
-  // Auto-map any future assets dropped into public/assets/*
+  // Auto-map any future product assets dropped into public/assets/* (excluding branding & ambient hero backgrounds)
   const unmappedAssets = SCANNED_MEDIA_FILES.filter(
-    (asset) => asset.folder !== 'branding' && !mappedAssetIds.has(asset.id)
+    (asset) =>
+      asset.folder !== 'branding' &&
+      !AMBIENT_BACKGROUND_FILES.has(asset.fileName) &&
+      !mappedAssetIds.has(asset.id)
   );
 
   unmappedAssets.forEach((asset) => {
@@ -649,7 +661,9 @@ function buildCuratedProducts(): {
 
 function buildVideoReels(): VideoReel[] {
   const videoAssets = SCANNED_MEDIA_FILES.filter(
-    (asset) => asset.mediaType === 'video'
+    (asset) =>
+      asset.mediaType === 'video' &&
+      !AMBIENT_BACKGROUND_FILES.has(asset.fileName)
   );
 
   const loafPhoto = findAssetByFile('assorted-loaf-cakes-tray.jpeg')?.src;
